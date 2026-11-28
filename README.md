@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1117,40:5c0000,100:dc0000&text=WaguriRyu&fontColor=ffffff&fontSize=84&fontAlignY=42&animation=twinkling" alt="WaguriRyu banner" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=FFB4A9&center=true&vCenter=true&width=820&lines=01000001+01101110+01101001+01101101+01100101;Anime+Lover;01010011+01101000+01101111+01101110+01100101+01101110;Shonen+Mode;01001110+01100001+01101011+01100001+01101101+01100001;Nakama+Power;01000100+01110010+01100001+01100111+01101111+01101110;Dragon+Mode" alt="texto animado"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=FFB4A9&center=true&vCenter=true&width=820&lines=01000100+01100001+01110100+01110100+01100101;Dattebayo%21;01010000+01101100+01110101+01110011;Plus+Ultra%21;01011001+01100001+01110010+01100101;Yare+yare+daze...;01010100+01100001+01110100+01100001+01101011+01100001+01100101;Tatakae%21+Tatakae%21;01001011+01100001+01101101+01100101;Kame...+hame...+HAAA%21;01001110+01100001+01101011+01100001+01101101+01100001;Nakama+primero" alt="texto animado"/>
 
 <img src="https://github.com/JGRyuuTB/JGRyuuTB/raw/main/logo-dragon.png" alt="JG Ryuu dragon logo" width="160"/>
 
@@ -16,7 +16,6 @@
 
 <a href="https://t.me/JG_ryuu"><img src="https://img.shields.io/badge/Telegram-@JG__ryuu-dc0000?style=flat&labelColor=0d1117&logo=telegram&logoColor=white"/></a>
 <a href="https://t.me/dragonsbastion"><img src="https://img.shields.io/badge/Canal-Dragon's%20Bastion-dc0000?style=flat&labelColor=0d1117&logo=telegram&logoColor=white"/></a>
-<a href="https://www.youtube.com/@KyuuTBtech"><img src="https://img.shields.io/badge/YouTube-Kyuu%20TB%20Tech-dc0000?style=flat&labelColor=0d1117&logo=youtube&logoColor=white"/></a>
 <img src="https://komarev.com/ghpvc/?username=JGRyuuTB&style=flat&color=dc0000&label=PROFILE+VIEWS"/>
 
 <br/>
@@ -155,23 +154,6 @@
 </div>
 
 
-<a id="flujo"></a>
-
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="32" align="center"/> Mi flujo de trabajo
-
-<img src="https://capsule-render.vercel.app/api?type=rounded&height=14&color=0:0d1117,50:dc0000,100:0d1117&animation=fadeIn" width="100%" alt=""/>
-
-```mermaid
-flowchart LR
-  A(["Idea"]) --> B(["Kotlin + Compose"])
-  B --> C(["Material You"])
-  C --> D(["GitHub Actions"])
-  D --> E(["Release"])
-  E --> F(["Dragon's Bastion"])
-  classDef n fill:#930009,stroke:#dc0000,color:#ffdad4,stroke-width:2px
-  class A,B,C,D,E,F n
-```
-
 <a id="stack"></a>
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e0_fe0f/512.gif" width="32" align="center"/> Tech stack
@@ -301,7 +283,6 @@ flowchart LR
 
 <a href="https://t.me/JG_ryuu"><img src="https://img.shields.io/badge/Message%20me-Telegram-dc0000?style=flat&labelColor=0d1117&logo=telegram&logoColor=white"/></a>
 <a href="https://t.me/dragonsbastion"><img src="https://img.shields.io/badge/Join-Dragon's%20Bastion-930009?style=flat&labelColor=0d1117&logo=telegram&logoColor=white"/></a>
-<a href="https://www.youtube.com/@KyuuTBtech"><img src="https://img.shields.io/badge/Watch-Kyuu%20TB%20Tech-ffb4a9?style=flat&labelColor=0d1117&logo=youtube&logoColor=690003"/></a>
 
 <br/><br/>
 
