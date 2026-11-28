@@ -37,14 +37,19 @@
 
 <br/><br/>
 
-<sub>🧭 Navegación rápida</sub>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=900&color=A08C89&center=true&vCenter=true&width=300&lines=Navegaci%C3%B3n+r%C3%A1pida" alt="texto animado"/>
 
-<a href="#sobre-mi"><img src="https://img.shields.io/badge/Sobre%20m%C3%AD-1a1110?style=flat&labelColor=930009&color=271d1c" alt="Sobre%20m%C3%AD"/></a>
-<a href="#material-you"><img src="https://img.shields.io/badge/Material%20You-1a1110?style=flat&labelColor=930009&color=271d1c" alt="Material%20You"/></a>
-<a href="#stack"><img src="https://img.shields.io/badge/Stack-1a1110?style=flat&labelColor=930009&color=271d1c" alt="Stack"/></a>
-<a href="#otaku"><img src="https://img.shields.io/badge/Otaku-1a1110?style=flat&labelColor=930009&color=271d1c" alt="Otaku"/></a>
-<a href="#stats"><img src="https://img.shields.io/badge/Stats-1a1110?style=flat&labelColor=930009&color=271d1c" alt="Stats"/></a>
-<a href="#contacto"><img src="https://img.shields.io/badge/Contacto-1a1110?style=flat&labelColor=930009&color=271d1c" alt="Contacto"/></a>
+<br/>
+
+<a href="#sobre-mi"><img src="https://img.shields.io/badge/%F0%9F%90%B2-Sobre%20m%C3%AD-ffb4a9?style=flat&labelColor=930009" height="30" alt="Sobre mí"/></a>
+<a href="#material-you"><img src="https://img.shields.io/badge/%F0%9F%8E%A8-Material%20You-ffb4a9?style=flat&labelColor=930009" height="30" alt="Material You"/></a>
+<a href="#stack"><img src="https://img.shields.io/badge/%F0%9F%A7%B0-Stack-ffb4a9?style=flat&labelColor=930009" height="30" alt="Stack"/></a>
+
+<br/>
+
+<a href="#otaku"><img src="https://img.shields.io/badge/%F0%9F%8C%B8-Otaku-ffb4a9?style=flat&labelColor=930009" height="30" alt="Otaku"/></a>
+<a href="#stats"><img src="https://img.shields.io/badge/%F0%9F%93%8A-Stats-ffb4a9?style=flat&labelColor=930009" height="30" alt="Stats"/></a>
+<a href="#contacto"><img src="https://img.shields.io/badge/%F0%9F%93%AC-Contacto-ffb4a9?style=flat&labelColor=930009" height="30" alt="Contacto"/></a>
 
 </div>
 
