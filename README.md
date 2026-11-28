@@ -1,130 +1,238 @@
-<!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0d1117,50:5c0000,100:dc0000&text=JG%20Ryuu&fontColor=ffffff&fontSize=72&fontAlignY=38&desc=Android%20Developer%20%C2%B7%20Kernel%20Builder%20%C2%B7%20Dragon%20Mode&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="JG Ryuu">
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="logo-dragon.png" width="170" alt="JG Ryuu dragon logo">
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0d1117,50:5c0000,100:dc0000&text=JG%20Ryuu&fontColor=ffffff&fontSize=80&fontAlignY=36&desc=Android%20Developer%20%C2%B7%20Kernel%20Builder%20%C2%B7%20Dragon%20Mode&descAlignY=58&descSize=18&animation=twinkling" alt="JG Ryuu banner" width="100%"/>
 
-<h1 align="center">Hi, I'm Waguri Ryu 🐉</h1>
+<img src="https://github.com/JGRyuuTB/JGRyuuTB/raw/main/logo-dragon.png" alt="JG Ryuu dragon logo" width="150"/>
 
-<p align="center">
-  <a href="https://github.com/JGRyuuTB">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=DC0000&center=true&vCenter=true&width=600&lines=Android+developer+%C2%B7+Kotlin+%26+Compose;Material+You+%26+Pixel-style+apps;Custom+Android+kernels+for+Miatoll;Automating+everything+with+GitHub+Actions" alt="Typing SVG">
-  </a>
-</p>
+# <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="38" align="center"/> Hola, soy Waguri Ryu <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="38" align="center"/>
 
-<p align="center">
-  <a href="https://t.me/JG_ryuu"><img src="https://img.shields.io/badge/Telegram-@JG__ryuu-dc0000?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117" alt="Telegram"></a>
-  <a href="https://t.me/dragonsbastion"><img src="https://img.shields.io/badge/Channel-Dragon's%20Bastion-dc0000?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117" alt="Dragon's Bastion"></a>
-  <img src="https://komarev.com/ghpvc/?username=JGRyuuTB&style=for-the-badge&color=dc0000&label=PROFILE+VIEWS" alt="Profile views">
-</p>
+<a href="https://github.com/JGRyuuTB">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=DC0000&center=true&vCenter=true&width=720&lines=Android+developer+%C2%B7+Kotlin+%26+Compose;Material+You+%26+Pixel-style+apps;Custom+Android+kernels+for+Miatoll;Automating+everything+with+GitHub+Actions;Nakama+primero%2C+commits+despu%C3%A9s" alt="Typing SVG"/>
+</a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0d1117,50:dc0000,100:0d1117" width="100%" alt="">
+<br/>
 
-## 🐉 About me
+<a href="https://t.me/JG_ryuu"><img src="https://img.shields.io/badge/Telegram-@JG__ryuu-dc0000?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117"/></a>
+<a href="https://t.me/dragonsbastion"><img src="https://img.shields.io/badge/Channel-Dragon's%20Bastion-dc0000?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117"/></a>
+<a href="https://www.youtube.com/@KyuuTBtech"><img src="https://img.shields.io/badge/YouTube-Kyuu%20TB%20Tech-dc0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117"/></a>
+<img src="https://komarev.com/ghpvc/?username=JGRyuuTB&style=for-the-badge&color=dc0000&label=PROFILE+VIEWS"/>
 
-<table>
-<tr>
-<td width="60%" valign="top">
+<br/><br/>
 
-- 📱 I build **Android apps** with **Kotlin** and **Jetpack Compose**, styled after native Pixel apps.
-- 🎨 Obsessed with **Material You / Material Design 3**, clean UI and smooth animations.
-- 🧬 I build **custom Android kernels** for the Xiaomi Miatoll family.
-- ⚙️ Everything I make is compiled and released with **GitHub Actions**.
-- 📣 Project updates on [**Dragon's Bastion**](https://t.me/dragonsbastion).
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="26"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="26"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="26"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="26"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="26"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="26"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="26"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="26"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="26"/>
 
-</td>
-<td width="40%" align="center" valign="middle">
+</div>
 
-<img src="https://img.shields.io/badge/🐉-Dragon%20Mode%20ON-dc0000?style=for-the-badge&labelColor=0d1117" alt="Dragon mode"><br><br>
-<img src="https://img.shields.io/badge/📍-Android%20%26%20Kernel-dc0000?style=flat-square&labelColor=0d1117" alt="Focus"><br>
-<img src="https://img.shields.io/badge/💬-Español%20%C2%B7%20English-dc0000?style=flat-square&labelColor=0d1117" alt="Languages">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0d1117,50:dc0000,100:0d1117" width="100%"/>
 
-</td>
-</tr>
-</table>
-
-## 🚀 Featured projects
-
-<p align="center">
-  <a href="https://github.com/JGRyuuTB/ZERO-002-RTX-Kernel">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=ZERO-002-RTX-Kernel&theme=react&hide_border=true&bg_color=0d1117&title_color=dc0000&icon_color=dc0000&text_color=c9d1d9" alt="ZERO-002-RTX Kernel">
-  </a>
-  <a href="https://github.com/JGRyuuTB/Pixel-Gallery">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=Pixel-Gallery&theme=react&hide_border=true&bg_color=0d1117&title_color=dc0000&icon_color=dc0000&text_color=c9d1d9" alt="Pixel Gallery You">
-  </a>
-</p>
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f432/512.gif" width="32" align="center"/> Sobre mí
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🩷 [ZERO-002-RTX Kernel](https://github.com/JGRyuuTB/ZERO-002-RTX-Kernel)
-Android 17 kernel for **Redmi Note 9S / 9 Pro / 9 Pro Max · POCO M2 Pro**.
-Two flavours: **Vanilla** (non-root) and **BakaSU** (root). Built with Clang + LLD
-and shipped as flashable AnyKernel3 ZIPs.
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4f1/512.gif" width="22" align="center"/> Creo **apps Android** con **Kotlin** y **Jetpack Compose**, con estilo nativo de Pixel.
 
-<img src="https://img.shields.io/badge/Kernel-4.14→5.15-dc0000?style=flat-square&labelColor=0d1117">
-<img src="https://img.shields.io/badge/Android-17-dc0000?style=flat-square&logo=android&logoColor=white&labelColor=0d1117">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3a8/512.gif" width="22" align="center"/> Obsesionado con **Material You / Material Design 3**, UI limpia y animaciones suaves.
+
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9ec/512.gif" width="22" align="center"/> Compilo **kernels de Android** personalizados para la familia Xiaomi Miatoll.
 
 </td>
 <td width="50%" valign="top">
 
-### 🖼️ [Pixel Gallery You](https://github.com/JGRyuuTB/Pixel-Gallery)
-Open-source photo and video gallery for Android. Material You, glass navigation bar and a
-built-in video player. **No ads, no trackers, no internet.**
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2699_fe0f/512.gif" width="22" align="center"/> Todo lo que hago se compila y publica con **GitHub Actions**.
 
-<img src="https://img.shields.io/badge/Kotlin-dc0000?style=flat-square&logo=kotlin&logoColor=white&labelColor=0d1117">
-<img src="https://img.shields.io/badge/Compose-dc0000?style=flat-square&logo=jetpackcompose&logoColor=white&labelColor=0d1117">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4e3/512.gif" width="22" align="center"/> Novedades de mis proyectos en [**Dragon's Bastion**](https://t.me/dragonsbastion).
+
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ac/512.gif" width="22" align="center"/> Español · English
 
 </td>
 </tr>
 </table>
 
-## 🛠️ Tech stack
+<div align="center">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,python,linux,c,bash,gradle,githubactions,git,github,vscode&theme=dark&perline=11" alt="Tech stack">
-</p>
+<img src="https://img.shields.io/badge/🐉-Dragon%20Mode%20ON-dc0000?style=for-the-badge&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/📍-Android%20%26%20Kernel-dc0000?style=flat-square&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/🌸-Anime%20Lover-dc0000?style=flat-square&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/🎧-Lo--fi%20%26%20Code-dc0000?style=flat-square&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/☕-Powered%20by%20Caffeine-dc0000?style=flat-square&labelColor=0d1117"/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-0d1117?style=for-the-badge&logo=jetpackcompose&logoColor=dc0000" alt="Jetpack Compose">
-  <img src="https://img.shields.io/badge/Material%20You-0d1117?style=for-the-badge&logo=materialdesign&logoColor=dc0000" alt="Material You">
-  <img src="https://img.shields.io/badge/Android-0d1117?style=for-the-badge&logo=android&logoColor=dc0000" alt="Android">
-  <img src="https://img.shields.io/badge/Clang%20%2F%20LLVM-0d1117?style=for-the-badge&logo=llvm&logoColor=dc0000" alt="Clang / LLVM">
-  <img src="https://img.shields.io/badge/Termux-0d1117?style=for-the-badge&logo=gnometerminal&logoColor=dc0000" alt="Termux">
-</p>
+</div>
 
-## 📊 GitHub stats
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ab/512.gif" width="32" align="center"/> Mensaje aleatorio
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JGRyuuTB&show_icons=true&hide_border=true&bg_color=0d1117&title_color=dc0000&icon_color=dc0000&text_color=c9d1d9&rank_icon=github" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JGRyuuTB&layout=compact&hide_border=true&bg_color=0d1117&title_color=dc0000&text_color=c9d1d9" alt="Top languages">
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=JGRyuuTB&hide_border=true&background=0d1117&ring=dc0000&fire=dc0000&currStreakLabel=dc0000&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" alt="GitHub streak">
-</p>
+<!--RANDOM_START-->
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center"/> **El poder de la amistad también compila a la primera.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center"/>
+<!--RANDOM_END-->
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JGRyuuTB&bg_color=0d1117&color=c9d1d9&line=dc0000&point=ffffff&area=true&area_color=dc0000&hide_border=true&title_color=dc0000" width="100%" alt="Contribution graph">
-</p>
+<sub>Se actualiza solo con GitHub Actions · recarga más tarde para ver otro</sub>
 
-## 📬 Let's connect
+<br/>
 
-<p align="center">
-  <a href="https://t.me/JG_ryuu"><img src="https://img.shields.io/badge/Message%20me-Telegram-dc0000?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117" alt="Telegram"></a>
-  <a href="https://t.me/dragonsbastion"><img src="https://img.shields.io/badge/Join-Dragon's%20Bastion-dc0000?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117" alt="Dragon's Bastion"></a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=1200&color=C9D1D9&center=true&vCenter=true&width=760&random=true&lines=Plot+twist%3A+el+bug+estaba+en+el+kernel;Power+level%3A+over+9000+commits;git+push+--force+de+voluntad;Isekai%3A+reencarn%C3%A9+en+un+kernel+de+Android;Un+build+exitoso+vale+m%C3%A1s+que+mil+openings;Tsundere+code%3A+falla+pero+en+el+fondo+funciona;Arco+de+entrenamiento%3A+depurando+hasta+la+madrugada;Mi+IDE+tiene+m%C3%A1s+temas+que+un+opening+de+shonen;Senpai%2C+notice+my+pull+request;Dattebayo%21+Gradle+sync+terminado" alt="Mensajes aleatorios"/>
 
-<!-- ═══════════════════════════  FOOTER  ═══════════════════════════ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:dc0000,50:5c0000,100:0d1117" width="100%" alt="">
-</p>
+<br/>
 
-<p align="center">
-  <img src="logo-dragon.png" width="60" alt="JG Ryuu"><br>
-  <sub>Forged with 🔥 by <b>JG Ryuu</b></sub>
-</p>
+<img src="https://readme-jokes.vercel.app/api?theme=radical&hideBorder&bgColor=0d1117&textColor=c9d1d9&borderColor=dc0000" alt="Chiste de programadores aleatorio"/>
+
+</div>
+
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="32" align="center"/> Proyectos destacados
+
+<div align="center">
+
+<a href="https://github.com/JGRyuuTB/ZERO-002-RTX-Kernel"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=ZERO-002-RTX-Kernel&theme=react&hide_border=true&bg_color=0d1117&title_color=dc0000&icon_color=dc0000&text_color=c9d1d9"/></a>
+<a href="https://github.com/JGRyuuTB/Pixel-Gallery"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=Pixel-Gallery&theme=react&hide_border=true&bg_color=0d1117&title_color=dc0000&icon_color=dc0000&text_color=c9d1d9"/></a>
+
+</div>
+
+<details open>
+<summary><b><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1fa77/512.gif" width="22" align="center"/> ZERO-002-RTX Kernel</b> · <i>pulsa para abrir/cerrar</i></summary>
+<br/>
+
+Kernel de **Android 17** para **Redmi Note 9S / 9 Pro / 9 Pro Max · POCO M2 Pro**. Dos versiones: **Vanilla** (sin root) y **BakaSU** (con root). Compilado con Clang + LLD y distribuido como ZIPs flasheables con AnyKernel3.
+
+<img src="https://img.shields.io/badge/Kernel-4.14→5.15-dc0000?style=flat-square&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/Android-17-dc0000?style=flat-square&logo=android&logoColor=white&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/Clang-LLD-dc0000?style=flat-square&logo=llvm&logoColor=white&labelColor=0d1117"/>
+
+</details>
+
+<details open>
+<summary><b><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f5bc_fe0f/512.gif" width="22" align="center"/> Pixel Gallery You</b> · <i>pulsa para abrir/cerrar</i></summary>
+<br/>
+
+Galería de fotos y vídeos de código abierto para Android. Material You, barra de navegación de cristal y reproductor de vídeo integrado. **Sin anuncios, sin rastreadores, sin internet.**
+
+<img src="https://img.shields.io/badge/Kotlin-dc0000?style=flat-square&logo=kotlin&logoColor=white&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/Compose-dc0000?style=flat-square&logo=jetpackcompose&logoColor=white&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/Material%20You-dc0000?style=flat-square&logo=materialdesign&logoColor=white&labelColor=0d1117"/>
+
+</details>
+
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e0_fe0f/512.gif" width="32" align="center"/> Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,python,linux,c,bash,gradle,githubactions,git,github,vscode&theme=dark&perline=11"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Jetpack%20Compose-0d1117?style=for-the-badge&logo=jetpackcompose&logoColor=dc0000"/>
+<img src="https://img.shields.io/badge/Material%20You-0d1117?style=for-the-badge&logo=materialdesign&logoColor=dc0000"/>
+<img src="https://img.shields.io/badge/Android-0d1117?style=for-the-badge&logo=android&logoColor=dc0000"/>
+<img src="https://img.shields.io/badge/Clang%20%2F%20LLVM-0d1117?style=for-the-badge&logo=llvm&logoColor=dc0000"/>
+<img src="https://img.shields.io/badge/Termux-0d1117?style=for-the-badge&logo=gnometerminal&logoColor=dc0000"/>
+
+</div>
+
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="32" align="center"/> Zona otaku
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Crunchyroll-0d1117?style=for-the-badge&logo=crunchyroll&logoColor=dc0000"/>
+<img src="https://img.shields.io/badge/MyAnimeList-0d1117?style=for-the-badge&logo=myanimelist&logoColor=dc0000"/>
+<img src="https://img.shields.io/badge/Shonen-Mode%20ON-dc0000?style=for-the-badge&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/Opening-Skip%3F%20Never-dc0000?style=for-the-badge&labelColor=0d1117"/>
+
+<br/><br/>
+
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3a7/512.gif" width="30"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3ae/512.gif" width="30"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4bb/512.gif" width="30"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="30"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="30"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f319/512.gif" width="30"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2b50/512.gif" width="30"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="30"/>
+
+</div>
+
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="32" align="center"/> Waifus del día
+
+<div align="center">
+
+<!--WAIFU_START-->
+<img src="https://capsule-render.vercel.app/api?type=rounded&height=120&color=0:0d1117,100:dc0000&text=Waifus%20cargando...&fontColor=ffffff&fontSize=28&animation=fadeIn" alt="waifus cargando"/>
+<!--WAIFU_END-->
+
+<sub>Cambian solas cada 6 horas · ejecuta el workflow una vez para que aparezcan</sub>
+
+</div>
+
+<details>
+<summary><b>🍥 Pulsa aquí: reglas de un dev otaku</b></summary>
+<br/>
+
+1. 🌸 Todo buen proyecto empieza con un opening épico.
+2. ⚡ Si el build falla, es solo el episodio de relleno.
+3. 🐉 Un kernel bien compilado es un final feliz.
+4. 💖 Material You: porque hasta las apps merecen glow up.
+5. 🔥 Nunca subas a producción sin entrenar antes.
+
+</details>
+
+<details>
+<summary><b>🎮 Pulsa aquí: mini quiz — ¿qué dev eres hoy?</b></summary>
+<br/>
+
+| Si hoy te sientes... | Eres... |
+| :-- | :-- |
+| 😴 Sin café | Protagonista en el episodio 1 |
+| ⚡ Con 10 pestañas de Stack Overflow | Arco de entrenamiento |
+| 🔥 Con el build verde | Modo Super Saiyajin |
+| 🐉 Compilando un kernel | Jefe final desbloqueado |
+
+</details>
+
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ca/512.gif" width="32" align="center"/> GitHub stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=JGRyuuTB&show_icons=true&hide_border=true&bg_color=0d1117&title_color=dc0000&icon_color=dc0000&text_color=c9d1d9&rank_icon=github" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JGRyuuTB&layout=compact&hide_border=true&bg_color=0d1117&title_color=dc0000&text_color=c9d1d9" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com?user=JGRyuuTB&hide_border=true&background=0d1117&ring=dc0000&fire=dc0000&currStreakLabel=dc0000&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" alt="GitHub streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=JGRyuuTB&bg_color=0d1117&color=c9d1d9&line=dc0000&point=ffffff&area=true&area_color=dc0000&hide_border=true&title_color=dc0000" alt="Contribution graph"/>
+
+</div>
+
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f40d/512.gif" width="32" align="center"/> Snake
+
+<div align="center">
+
+<picture>
+  <img alt="Snake animation" src="https://raw.githubusercontent.com/JGRyuuTB/JGRyuuTB/output/snake.svg"/>
+</picture>
+
+</div>
+
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ec/512.gif" width="32" align="center"/> Conectemos
+
+<div align="center">
+
+<a href="https://t.me/JG_ryuu"><img src="https://img.shields.io/badge/Message%20me-Telegram-dc0000?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117"/></a>
+<a href="https://t.me/dragonsbastion"><img src="https://img.shields.io/badge/Join-Dragon's%20Bastion-dc0000?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117"/></a>
+<a href="https://www.youtube.com/@KyuuTBtech"><img src="https://img.shields.io/badge/Watch-Kyuu%20TB%20Tech-dc0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117"/></a>
+
+<br/><br/>
+
+<img src="https://github.com/JGRyuuTB/JGRyuuTB/raw/main/logo-dragon.png" alt="JG Ryuu" width="90"/>
+
+**Forjado con** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="22" align="center"/> **por JG Ryuu**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:dc0000,50:5c0000,100:0d1117&animation=fadeIn" width="100%"/>
+
+</div>
