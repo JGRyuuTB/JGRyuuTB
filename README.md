@@ -26,7 +26,14 @@
 
 <br/><br/>
 
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="28"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="28"/>
+
+<br/><br/>
+
+<!--REPOS_START-->
+<a href="https://github.com/JGRyuuTB/ZERO-002-RTX-Kernel"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=ZERO-002-RTX-Kernel&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7"/></a>
+<a href="https://github.com/JGRyuuTB/Pixel-Gallery"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=Pixel-Gallery&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7"/></a>
+<!--REPOS_END-->
 
 <br/><br/>
 
@@ -34,7 +41,6 @@
 
 <a href="#sobre-mi"><img src="https://img.shields.io/badge/Sobre%20m%C3%AD-1a1110?style=flat&labelColor=930009&color=271d1c" alt="Sobre%20m%C3%AD"/></a>
 <a href="#material-you"><img src="https://img.shields.io/badge/Material%20You-1a1110?style=flat&labelColor=930009&color=271d1c" alt="Material%20You"/></a>
-<a href="#proyectos"><img src="https://img.shields.io/badge/Proyectos-1a1110?style=flat&labelColor=930009&color=271d1c" alt="Proyectos"/></a>
 <a href="#stack"><img src="https://img.shields.io/badge/Stack-1a1110?style=flat&labelColor=930009&color=271d1c" alt="Stack"/></a>
 <a href="#otaku"><img src="https://img.shields.io/badge/Otaku-1a1110?style=flat&labelColor=930009&color=271d1c" alt="Otaku"/></a>
 <a href="#stats"><img src="https://img.shields.io/badge/Stats-1a1110?style=flat&labelColor=930009&color=271d1c" alt="Stats"/></a>
@@ -121,7 +127,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center"/> **Debuggear de madrugada: arco de entrenamiento activado.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center"/> **El poder de la amistad también compila a la primera.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center"/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -139,22 +145,6 @@
 <img src="https://readme-jokes.vercel.app/api?theme=radical&hideBorder&bgColor=1a1110&textColor=e7bdb7&borderColor=930009" alt="Chiste de programadores aleatorio"/>
 
 </div>
-
-<a id="proyectos"></a>
-
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="32" align="center"/> Proyectos destacados
-
-<img src="https://capsule-render.vercel.app/api?type=rounded&height=14&color=0:0d1117,50:dc0000,100:0d1117&animation=fadeIn" width="100%" alt=""/>
-
-<div align="center">
-
-<!--REPOS_START-->
-<a href="https://github.com/JGRyuuTB/ZERO-002-RTX-Kernel"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=ZERO-002-RTX-Kernel&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7"/></a>
-<a href="https://github.com/JGRyuuTB/Pixel-Gallery"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=Pixel-Gallery&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7"/></a>
-<!--REPOS_END-->
-
-</div>
-
 
 <a id="stack"></a>
 
