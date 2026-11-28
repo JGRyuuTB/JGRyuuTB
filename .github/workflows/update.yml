@@ -1,0 +1,90 @@
+name: Waifus y mensaje aleatorio
+
+on:
+  push:
+    paths:
+      - ".github/workflows/**"
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Renovar waifus y mensaje
+        run: |
+          python3 - << 'PY'
+          import json, random, re, urllib.request
+
+          E = "https://fonts.gstatic.com/s/e/notoemoji/latest/{}/512.gif"
+          icons = ["1f338", "1f525", "2728", "1f409", "1f496", "26a1", "1f365", "1f680"]
+          messages = [
+              "El poder de la amistad también compila a la primera.",
+              "Plot twist: el bug estaba en el kernel.",
+              "No es un bug, es un arco de desarrollo de personaje.",
+              "Nakama primero, commits después.",
+              "Hoy toca entrenar: un commit más y subo de nivel.",
+              "Los mejores kernels se compilan con determinación.",
+              "Si el build falla, es solo el episodio de relleno.",
+              "Material You: porque hasta las apps merecen un glow up.",
+              "Senpai, mira mi pull request.",
+              "Un dev otaku nunca se rinde: ejecuta git push de nuevo.",
+              "El código limpio es el verdadero final feliz.",
+              "Reencarné como dev de Android y ahora tengo Compose.",
+              "Dattebayo: Gradle sync terminado.",
+              "Mi IDE tiene más temas que un opening de shonen.",
+              "Refactorizar es mi técnica secreta.",
+              "Power level: over 9000 commits.",
+              "Cada línea de código es un paso hacia el siguiente arco.",
+              "Debuggear de madrugada: arco de entrenamiento activado.",
+          ]
+
+          text = open("README.md", encoding="utf-8").read()
+
+          # Mensaje aleatorio
+          img = f'<img src="{E.format(random.choice(icons))}" width="24" align="center"/>'
+          block = f"<!--RANDOM_START-->\n{img} **{random.choice(messages)}** {img}\n<!--RANDOM_END-->"
+          text = re.sub(r"<!--RANDOM_START-->.*?<!--RANDOM_END-->", block, text, flags=re.S)
+
+          # Waifus: solo endpoints SFW de waifu.pics
+          def fetch(cat):
+              try:
+                  req = urllib.request.Request(
+                      f"https://api.waifu.pics/sfw/{cat}",
+                      headers={"User-Agent": "Mozilla/5.0"},
+                  )
+                  with urllib.request.urlopen(req, timeout=15) as r:
+                      return json.load(r)["url"]
+              except Exception as e:
+                  print("waifu error:", cat, e)
+                  return None
+
+          def repl(m):
+              cat, h, old = m.group(1), m.group(2), m.group(0)
+              url = fetch(cat)
+              if not url:
+                  return old
+              return f'<!--W:{cat}:{h}--><img src="{url}" height="{h}" alt="waifu {cat}"/><!--/W-->'
+
+          text = re.sub(r"<!--W:(\w+):(\d+)-->.*?<!--/W-->", repl, text, flags=re.S)
+          open("README.md", "w", encoding="utf-8").write(text)
+          PY
+
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "chore: waifus y mensaje aleatorio"
+          git pull --rebase
+          git push
