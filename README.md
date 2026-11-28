@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=270&color=0:0d1117,40:5c0000,100:dc0000&text=JG%20Ryuu&fontColor=ffffff&fontSize=84&fontAlignY=36&desc=Android%20Developer%20%C2%B7%20Kernel%20Builder%20%C2%B7%20Dragon%20Mode&descAlignY=58&descSize=18&animation=twinkling" alt="JG Ryuu banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1117,40:5c0000,100:dc0000&text=WaguriRyu&fontColor=ffffff&fontSize=84&fontAlignY=42&animation=twinkling" alt="WaguriRyu banner" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=FFB4A9&center=true&vCenter=true&width=820&lines=01000001+01101110+01101001+01101101+01100101;Anime+Lover;01010011+01101000+01101111+01101110+01100101+01101110;Shonen+Mode;01001110+01100001+01101011+01100001+01101101+01100001;Nakama+Power;01000100+01110010+01100001+01100111+01101111+01101110;Dragon+Mode" alt="texto animado"/>
 
 <img src="https://github.com/JGRyuuTB/JGRyuuTB/raw/main/logo-dragon.png" alt="JG Ryuu dragon logo" width="160"/>
 
@@ -59,8 +61,6 @@
 
 <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3a8/512.gif" width="22" align="center"/> Obsesionado con **Material You / Material Design 3**, UI limpia y animaciones suaves.
 
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9ec/512.gif" width="22" align="center"/> Compilo **kernels de Android** personalizados para la familia Xiaomi Miatoll.
-
 <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2699_fe0f/512.gif" width="22" align="center"/> Todo lo que hago se compila y publica con **GitHub Actions**.
 
 <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4e3/512.gif" width="22" align="center"/> Novedades de mis proyectos en [**Dragon's Bastion**](https://t.me/dragonsbastion).
@@ -77,15 +77,6 @@
 
 </div>
 
-<details open>
-<summary><b><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3af/512.gif" width="22" align="center"/> En qué estoy trabajando ahora</b></summary>
-<br/>
-
-- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1fa77/512.gif" width="20" align="center"/> Mejorando el kernel **ZERO-002-RTX** para Android 17.
-- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f5bc_fe0f/512.gif" width="20" align="center"/> Puliendo **Pixel Gallery You** (Material You, sin anuncios ni rastreadores).
-- <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="20" align="center"/> Automatizando compilaciones y releases con **GitHub Actions**.
-
-</details>
 
 <a id="material-you"></a>
 
@@ -163,48 +154,22 @@
 
 </div>
 
-<details open>
-<summary><b><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1fa77/512.gif" width="22" align="center"/> ZERO-002-RTX Kernel</b> · <i>pulsa para abrir/cerrar</i></summary>
-<br/>
-
-Kernel de **Android 17** para **Redmi Note 9S / 9 Pro / 9 Pro Max · POCO M2 Pro**. Dos versiones: **Vanilla** (sin root) y **BakaSU** (con root). Compilado con Clang + LLD y distribuido como ZIPs flasheables con AnyKernel3.
-
-<img src="https://img.shields.io/badge/Kernel-4.14→5.15-dc0000?style=flat&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/Android-17-dc0000?style=flat&labelColor=0d1117&logo=android&logoColor=white"/>
-<img src="https://img.shields.io/badge/Clang-LLD-dc0000?style=flat&labelColor=0d1117&logo=llvm&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vanilla-no%20root-930009?style=flat&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/BakaSU-root-ffb4a9?style=flat&labelColor=0d1117"/>
-
-</details>
-
-<details open>
-<summary><b><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f5bc_fe0f/512.gif" width="22" align="center"/> Pixel Gallery You</b> · <i>pulsa para abrir/cerrar</i></summary>
-<br/>
-
-Galería de fotos y vídeos de código abierto para Android. Material You, barra de navegación de cristal y reproductor de vídeo integrado. **Sin anuncios, sin rastreadores, sin internet.**
-
-<img src="https://img.shields.io/badge/Kotlin--dc0000?style=flat&labelColor=0d1117&logo=kotlin&logoColor=white"/>
-<img src="https://img.shields.io/badge/Compose--dc0000?style=flat&labelColor=0d1117&logo=jetpackcompose&logoColor=white"/>
-<img src="https://img.shields.io/badge/Material-You-dc0000?style=flat&labelColor=0d1117&logo=materialdesign&logoColor=white"/>
-<img src="https://img.shields.io/badge/Sin-anuncios-930009?style=flat&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/Sin-internet-ffb4a9?style=flat&labelColor=0d1117"/>
-
-</details>
 
 <a id="flujo"></a>
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f504/512.gif" width="32" align="center"/> Mi flujo de trabajo
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="32" align="center"/> Mi flujo de trabajo
 
 <img src="https://capsule-render.vercel.app/api?type=rounded&height=14&color=0:0d1117,50:dc0000,100:0d1117&animation=fadeIn" width="100%" alt=""/>
 
 ```mermaid
-%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#930009','primaryTextColor':'#ffdad4','primaryBorderColor':'#dc0000','lineColor':'#ffb4a9','secondaryColor':'#271d1c','tertiaryColor':'#1a1110','fontFamily':'Fira Code'}}}%%
 flowchart LR
-  A([💡 Idea]) --> B([📱 Kotlin + Compose])
-  B --> C([🎨 Material You])
-  C --> D([⚙️ GitHub Actions])
-  D --> E([📦 Release])
-  E --> F([📣 Dragon's Bastion])
+  A(["Idea"]) --> B(["Kotlin + Compose"])
+  B --> C(["Material You"])
+  C --> D(["GitHub Actions"])
+  D --> E(["Release"])
+  E --> F(["Dragon's Bastion"])
+  classDef n fill:#930009,stroke:#dc0000,color:#ffdad4,stroke-width:2px
+  class A,B,C,D,E,F n
 ```
 
 <a id="stack"></a>
@@ -219,11 +184,11 @@ flowchart LR
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Jetpack%20Compose--1a1110?style=flat&labelColor=1a1110&logo=jetpackcompose&logoColor=dc0000"/>
-<img src="https://img.shields.io/badge/Material%20You--1a1110?style=flat&labelColor=1a1110&logo=materialdesign&logoColor=dc0000"/>
-<img src="https://img.shields.io/badge/Android--1a1110?style=flat&labelColor=1a1110&logo=android&logoColor=dc0000"/>
-<img src="https://img.shields.io/badge/Clang%20%2F%20LLVM--1a1110?style=flat&labelColor=1a1110&logo=llvm&logoColor=dc0000"/>
-<img src="https://img.shields.io/badge/Termux--1a1110?style=flat&labelColor=1a1110&logo=gnometerminal&logoColor=dc0000"/>
+<img src="https://img.shields.io/badge/Jetpack%20Compose-1a1110?style=flat&labelColor=1a1110&logo=jetpackcompose&logoColor=dc0000"/>
+<img src="https://img.shields.io/badge/Material%20You-1a1110?style=flat&labelColor=1a1110&logo=materialdesign&logoColor=dc0000"/>
+<img src="https://img.shields.io/badge/Android-1a1110?style=flat&labelColor=1a1110&logo=android&logoColor=dc0000"/>
+<img src="https://img.shields.io/badge/Clang%20%2F%20LLVM-1a1110?style=flat&labelColor=1a1110&logo=llvm&logoColor=dc0000"/>
+<img src="https://img.shields.io/badge/Termux-1a1110?style=flat&labelColor=1a1110&logo=gnometerminal&logoColor=dc0000"/>
 
 </div>
 
@@ -239,8 +204,8 @@ flowchart LR
 
 <br/>
 
-<img src="https://img.shields.io/badge/Crunchyroll--1a1110?style=flat&labelColor=1a1110&logo=crunchyroll&logoColor=dc0000"/>
-<img src="https://img.shields.io/badge/MyAnimeList--1a1110?style=flat&labelColor=1a1110&logo=myanimelist&logoColor=dc0000"/>
+<img src="https://img.shields.io/badge/Crunchyroll-1a1110?style=flat&labelColor=1a1110&logo=crunchyroll&logoColor=dc0000"/>
+<img src="https://img.shields.io/badge/MyAnimeList-1a1110?style=flat&labelColor=1a1110&logo=myanimelist&logoColor=dc0000"/>
 <img src="https://img.shields.io/badge/Shonen-Mode%20ON-dc0000?style=flat&labelColor=0d1117"/>
 <img src="https://img.shields.io/badge/Opening-Skip%3F%20Never-930009?style=flat&labelColor=0d1117"/>
 
