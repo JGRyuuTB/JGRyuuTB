@@ -1,4 +1,4 @@
-name: Waifus y mensaje aleatorio
+name: Mensaje aleatorio
 
 on:
   push:
@@ -21,10 +21,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Renovar waifus y mensaje
+      - name: Elegir mensaje aleatorio
         run: |
           python3 - << 'PY'
-          import json, random, re, urllib.request
+          import random, re
 
           E = "https://fonts.gstatic.com/s/e/notoemoji/latest/{}/512.gif"
           icons = ["1f338", "1f525", "2728", "1f409", "1f496", "26a1", "1f365", "1f680"]
@@ -50,33 +50,9 @@ jobs:
           ]
 
           text = open("README.md", encoding="utf-8").read()
-
-          # Mensaje aleatorio
           img = f'<img src="{E.format(random.choice(icons))}" width="24" align="center"/>'
           block = f"<!--RANDOM_START-->\n{img} **{random.choice(messages)}** {img}\n<!--RANDOM_END-->"
           text = re.sub(r"<!--RANDOM_START-->.*?<!--RANDOM_END-->", block, text, flags=re.S)
-
-          # Waifus: solo endpoints SFW de waifu.pics
-          def fetch(cat):
-              try:
-                  req = urllib.request.Request(
-                      f"https://api.waifu.pics/sfw/{cat}",
-                      headers={"User-Agent": "Mozilla/5.0"},
-                  )
-                  with urllib.request.urlopen(req, timeout=15) as r:
-                      return json.load(r)["url"]
-              except Exception as e:
-                  print("waifu error:", cat, e)
-                  return None
-
-          def repl(m):
-              cat, h, old = m.group(1), m.group(2), m.group(0)
-              url = fetch(cat)
-              if not url:
-                  return old
-              return f'<!--W:{cat}:{h}--><img src="{url}" height="{h}" alt="waifu {cat}"/><!--/W-->'
-
-          text = re.sub(r"<!--W:(\w+):(\d+)-->.*?<!--/W-->", repl, text, flags=re.S)
           open("README.md", "w", encoding="utf-8").write(text)
           PY
 
@@ -85,6 +61,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md
-          git diff --cached --quiet || git commit -m "chore: waifus y mensaje aleatorio"
+          git diff --cached --quiet || git commit -m "chore: mensaje aleatorio"
           git pull --rebase
           git push
