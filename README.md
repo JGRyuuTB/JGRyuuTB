@@ -41,15 +41,15 @@
 
 <br/>
 
-<a href="#sobre-mi"><img src="https://img.shields.io/badge/%F0%9F%90%B2-Sobre%20m%C3%AD-ffb4a9?style=flat&labelColor=930009" height="30" alt="Sobre mí"/></a>
-<a href="#material-you"><img src="https://img.shields.io/badge/%F0%9F%8E%A8-Material%20You-ffb4a9?style=flat&labelColor=930009" height="30" alt="Material You"/></a>
-<a href="#stack"><img src="https://img.shields.io/badge/%F0%9F%A7%B0-Stack-ffb4a9?style=flat&labelColor=930009" height="30" alt="Stack"/></a>
+<a href="#sobre-mi"><img src="https://img.shields.io/badge/%F0%9F%90%B2-Sobre%20m%C3%AD-ffb4a9?style=flat&labelColor=930009" height="42" alt="Sobre mí"/></a>
+<a href="#material-you"><img src="https://img.shields.io/badge/%F0%9F%8E%A8-Material%20You-ffb4a9?style=flat&labelColor=930009" height="42" alt="Material You"/></a>
+<a href="#stack"><img src="https://img.shields.io/badge/%F0%9F%A7%B0-Stack-ffb4a9?style=flat&labelColor=930009" height="42" alt="Stack"/></a>
 
 <br/>
 
-<a href="#otaku"><img src="https://img.shields.io/badge/%F0%9F%8C%B8-Otaku-ffb4a9?style=flat&labelColor=930009" height="30" alt="Otaku"/></a>
-<a href="#stats"><img src="https://img.shields.io/badge/%F0%9F%93%8A-Stats-ffb4a9?style=flat&labelColor=930009" height="30" alt="Stats"/></a>
-<a href="#contacto"><img src="https://img.shields.io/badge/%F0%9F%93%AC-Contacto-ffb4a9?style=flat&labelColor=930009" height="30" alt="Contacto"/></a>
+<a href="#otaku"><img src="https://img.shields.io/badge/%F0%9F%8C%B8-Otaku-ffb4a9?style=flat&labelColor=930009" height="42" alt="Otaku"/></a>
+<a href="#stats"><img src="https://img.shields.io/badge/%F0%9F%93%8A-Stats-ffb4a9?style=flat&labelColor=930009" height="42" alt="Stats"/></a>
+<a href="#contacto"><img src="https://img.shields.io/badge/%F0%9F%93%AC-Contacto-ffb4a9?style=flat&labelColor=930009" height="42" alt="Contacto"/></a>
 
 </div>
 
