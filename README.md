@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center"/> **Un dev otaku nunca se rinde: ejecuta git push de nuevo.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center"/> **No es un bug, es un arco de desarrollo de personaje.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center"/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
