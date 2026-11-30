@@ -31,6 +31,8 @@
 <br/><br/>
 
 <!--REPOS_START-->
+<a href="https://github.com/JGRyuuTB/aurora-player"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=aurora-player&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7"/></a>
+<a href="https://github.com/JGRyuuTB/ZeroTK"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=ZeroTK&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7"/></a>
 <a href="https://github.com/JGRyuuTB/ZERO-002-RTX-Kernel"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=ZERO-002-RTX-Kernel&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7"/></a>
 <a href="https://github.com/JGRyuuTB/Pixel-Gallery"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=Pixel-Gallery&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7"/></a>
 <!--REPOS_END-->
@@ -132,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="24" align="center"/> **El poder de la amistad también compila a la primera.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="24" align="center"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center"/> **El código limpio es el verdadero final feliz.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center"/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
