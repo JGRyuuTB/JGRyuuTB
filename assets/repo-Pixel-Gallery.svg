@@ -4,8 +4,7 @@
 <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
 <path transform="translate(24 24)" d="M8 .6l2.3 4.9 5.3.7-3.9 3.7 1 5.3L8 12.6 3.3 15.2l1-5.3L.4 6.2l5.3-.7z" fill="#dc0000"/>
 <text x="48" y="38" font-size="16" font-weight="700" fill="#ffb4a9" text-anchor="start">Pixel-Gallery</text>
-<text x="26" y="64" font-size="12.5" font-weight="400" fill="#e7bdb7" text-anchor="start">Galería de fotos y vídeos para Android con Material</text>
-<text x="26" y="82" font-size="12.5" font-weight="400" fill="#e7bdb7" text-anchor="start">You.</text>
+<text x="26" y="64" font-size="12.5" font-weight="400" fill="#e7bdb7" text-anchor="start">Sin descripción.</text>
 <circle cx="31" cy="104" r="5" fill="#A97BFF"/>
 <text x="42" y="108" font-size="12" font-weight="400" fill="#a08c89" text-anchor="start">Kotlin</text>
 <path transform="translate(96 96) scale(.8)" d="M8 .6l2.3 4.9 5.3.7-3.9 3.7 1 5.3L8 12.6 3.3 15.2l1-5.3L.4 6.2l5.3-.7z" fill="#a08c89"/>

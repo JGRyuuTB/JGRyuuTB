@@ -32,9 +32,9 @@
 
 <!--REPOS_START-->
 <a href="https://github.com/JGRyuuTB/aurora-player"><img src="assets/repo-aurora-player.svg" width="400" alt="aurora-player"/></a>
+<a href="https://github.com/JGRyuuTB/Pixel-Gallery"><img src="assets/repo-Pixel-Gallery.svg" width="400" alt="Pixel-Gallery"/></a>
 <a href="https://github.com/JGRyuuTB/ZeroTK"><img src="assets/repo-ZeroTK.svg" width="400" alt="ZeroTK"/></a>
 <a href="https://github.com/JGRyuuTB/ZERO-002-RTX-Kernel"><img src="assets/repo-ZERO-002-RTX-Kernel.svg" width="400" alt="ZERO-002-RTX-Kernel"/></a>
-<a href="https://github.com/JGRyuuTB/Pixel-Gallery"><img src="assets/repo-Pixel-Gallery.svg" width="400" alt="Pixel-Gallery"/></a>
 <!--REPOS_END-->
 
 <br/><br/>
@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Nakama primero, commits después.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **El código limpio es el verdadero final feliz.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
