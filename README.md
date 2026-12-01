@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="24" align="center" alt=""/> **Reencarné como dev de Android y ahora tengo Compose.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/> **Reencarné como dev de Android y ahora tengo Compose.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://twitter.com/doogle3535"><img src="https://nekos.best/api/v2/neko/d3adff8c-d695-48f6-a5ac-365aaf21647b.png" height="240" alt="Arte de れとり" title="Arte de れとり"/></a>
-<a href="https://www.pixiv.net/en/users/3350981"><img src="https://nekos.best/api/v2/neko/f30c1cce-5a43-47f9-ac5c-10a90027348e.png" height="240" alt="Arte de れーかるる" title="Arte de れーかるる"/></a>
-<a href="https://www.pixiv.net/en/users/90317807"><img src="https://nekos.best/api/v2/neko/881c4273-b774-4b00-a2a1-67e218ecc6d4.png" height="240" alt="Arte de おゆはる" title="Arte de おゆはる"/></a>
+<a href="https://www.pixiv.net/en/users/9155411"><img src="https://nekos.best/api/v2/neko/67d9337e-44b7-4195-b8a6-a14425ff4193.png" height="240" alt="Arte de rucaco/るかこ" title="Arte de rucaco/るかこ"/></a>
+<a href="https://www.pixiv.net/en/users/13237579"><img src="https://nekos.best/api/v2/neko/17ed017f-1a40-40f8-b784-3d66765c492c.png" height="240" alt="Arte de ろゐず" title="Arte de ろゐず"/></a>
+<a href="https://www.pixiv.net/en/users/109107909"><img src="https://nekos.best/api/v2/neko/dcd1be5b-8830-4e16-a79f-fc7843aa1c54.png" height="240" alt="Arte de nanomiya" title="Arte de nanomiya"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
