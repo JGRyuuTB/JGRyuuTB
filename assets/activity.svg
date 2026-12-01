@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="230" viewBox="0 0 820 230" role="img" aria-label="Actividad reciente">
+<title>Actividad reciente</title>
+<rect x=".5" y=".5" rx="22" width="819" height="229" fill="#1a1110" stroke="#534341"/>
+<g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+<rect x="24" y="26" width="4" height="18" rx="2" fill="#dc0000"/>
+<text x="36" y="41" font-size="17" font-weight="700" fill="#ffb4a9" text-anchor="start">Actividad · últimos 30 días</text>
+<text x="28" y="120" font-size="14" font-weight="400" fill="#a08c89" text-anchor="start">Sin datos todavía</text>
+</g>
+</svg>

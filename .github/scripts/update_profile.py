@@ -3,7 +3,7 @@
 
 Bloques (entre marcadores HTML):
   RANDOM -> mensaje aleatorio
-  REPOS  -> tarjetas de repos destacados
+  REPOS  -> tarjetas de repos destacados (SVG propios en assets/)
   WAIFU  -> imagenes aleatorias (solo categorias SFW de waifu.pics)
 
 Los fallos de red NO rompen el workflow, pero se muestran como avisos
@@ -18,6 +18,9 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import cards  # noqa: E402
 
 README = "README.md"
 EMOJI = "https://fonts.gstatic.com/s/e/notoemoji/latest/{}/512.gif"
@@ -71,52 +74,17 @@ def random_message(text):
     return replace_block(text, "RANDOM", content)
 
 
-def featured_repos(text):
+def featured_repos(text, featured):
+    """Bloque REPOS con tarjetas SVG locales (assets/repo-<nombre>.svg)."""
+    if not featured:
+        return text  # cards.run ya emitio el aviso; se conserva el bloque anterior
     owner = os.environ.get("OWNER", "")
-    if not owner:
-        warn("Falta la variable OWNER; no se actualizan los repos destacados")
-        return text
-    count = int(os.environ.get("REPO_COUNT", "4"))
-    mode = os.environ.get("REPO_MODE", "recent")
-    headers = {
-        "Accept": "application/vnd.github+json",
-        "User-Agent": "profile-readme-updater",
-    }
-    if os.environ.get("GH_TOKEN"):
-        headers["Authorization"] = f"Bearer {os.environ['GH_TOKEN']}"
-    try:
-        repos = http_json(
-            f"https://api.github.com/users/{owner}/repos?per_page=100&type=owner&sort=pushed",
-            headers,
-        )
-    except (urllib.error.URLError, TimeoutError, ValueError) as e:
-        warn(f"No se pudieron leer los repos de {owner}: {e}")
-        return text
-
-    repos = [
-        r for r in repos
-        if not r.get("fork") and not r.get("archived") and r["name"].lower() != owner.lower()
-    ]
-    if mode == "stars":
-        repos.sort(key=lambda r: (r["stargazers_count"], r["pushed_at"] or ""), reverse=True)
-    else:
-        repos.sort(key=lambda r: r["pushed_at"] or "", reverse=True)
-    repos = repos[:count]
-    if not repos:
-        warn("No hay repos que mostrar; se conserva el bloque anterior")
-        return text
-
-    style = (
-        "theme=react&hide_border=true&border_radius=22&bg_color=1a1110"
-        "&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7"
-    )
-    cards = "\n".join(
+    cards_html = "\n".join(
         f'<a href="https://github.com/{owner}/{r["name"]}">'
-        f'<img src="https://github-readme-stats.vercel.app/api/pin/?username={owner}&repo={r["name"]}&{style}" '
-        f'alt="{html.escape(r["name"])}"/></a>'
-        for r in repos
+        f'<img src="assets/repo-{r["name"]}.svg" width="400" alt="{html.escape(r["name"])}"/></a>'
+        for r in featured
     )
-    return replace_block(text, "REPOS", cards)
+    return replace_block(text, "REPOS", cards_html)
 
 
 def waifus(text):
@@ -150,8 +118,16 @@ def main():
     with open(README, encoding="utf-8") as f:
         original = f.read()
     text = original
-    for step in (random_message, featured_repos, waifus):
-        text = step(text)
+    owner = os.environ.get("OWNER", "")
+    featured = cards.run(
+        owner, os.environ.get("GH_TOKEN", ""),
+        os.environ.get("REPO_MODE", "recent"), int(os.environ.get("REPO_COUNT", "4")),
+    ) if owner else None
+    if not owner:
+        warn("Falta la variable OWNER; no se generan tarjetas ni repos destacados")
+    text = random_message(text)
+    text = featured_repos(text, featured)
+    text = waifus(text)
     if text != original:
         with open(README, "w", encoding="utf-8") as f:
             f.write(text)

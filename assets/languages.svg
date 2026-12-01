@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200" role="img" aria-label="Lenguajes más usados">
+<title>Lenguajes más usados</title>
+<rect x=".5" y=".5" rx="22" width="399" height="199" fill="#1a1110" stroke="#534341"/>
+<g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+<rect x="24" y="26" width="4" height="18" rx="2" fill="#dc0000"/>
+<text x="36" y="41" font-size="17" font-weight="700" fill="#ffb4a9" text-anchor="start">Lenguajes más usados</text>
+<text x="28" y="100" font-size="14" font-weight="400" fill="#a08c89" text-anchor="start">Sin datos todavía</text>
+</g>
+</svg>

@@ -31,10 +31,10 @@
 <br/><br/>
 
 <!--REPOS_START-->
-<a href="https://github.com/JGRyuuTB/aurora-player"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=aurora-player&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7" alt="aurora-player"/></a>
-<a href="https://github.com/JGRyuuTB/Pixel-Gallery"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=Pixel-Gallery&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7" alt="Pixel-Gallery"/></a>
-<a href="https://github.com/JGRyuuTB/ZeroTK"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=ZeroTK&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7" alt="ZeroTK"/></a>
-<a href="https://github.com/JGRyuuTB/ZERO-002-RTX-Kernel"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=ZERO-002-RTX-Kernel&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7" alt="ZERO-002-RTX-Kernel"/></a>
+<a href="https://github.com/JGRyuuTB/aurora-player"><img src="assets/repo-aurora-player.svg" width="400" alt="aurora-player"/></a>
+<a href="https://github.com/JGRyuuTB/ZeroTK"><img src="assets/repo-ZeroTK.svg" width="400" alt="ZeroTK"/></a>
+<a href="https://github.com/JGRyuuTB/ZERO-002-RTX-Kernel"><img src="assets/repo-ZERO-002-RTX-Kernel.svg" width="400" alt="ZERO-002-RTX-Kernel"/></a>
+<a href="https://github.com/JGRyuuTB/Pixel-Gallery"><img src="assets/repo-Pixel-Gallery.svg" width="400" alt="Pixel-Gallery"/></a>
 <!--REPOS_END-->
 
 <br/><br/>
@@ -55,13 +55,13 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&height=14&color=0:0d1117,50:dc0000,100:0d1117&animation=fadeIn" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 <a id="sobre-mi"></a>
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f432/512.gif" width="32" align="center" alt=""/> Sobre mí
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&height=14&color=0:0d1117,50:dc0000,100:0d1117&animation=fadeIn" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
@@ -94,7 +94,7 @@
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3a8/512.gif" width="32" align="center" alt=""/> Material You
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&height=14&color=0:0d1117,50:dc0000,100:0d1117&animation=fadeIn" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
@@ -129,12 +129,12 @@
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ab/512.gif" width="32" align="center" alt=""/> Mensajes aleatorios
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&height=14&color=0:0d1117,50:dc0000,100:0d1117&animation=fadeIn" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/> **Material You: porque hasta las apps merecen un glow up.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Nakama primero, commits después.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -152,9 +152,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=900&color=FFB4A9&center=true&vCenter=true&width=780&random=true&lines=Tip%3A+usa+Baseline+Profiles+para+que+tu+app+arranque+m%C3%A1s+r%C3%A1pido;Tip%3A+Material+3+%2B+dynamic+color+en+Android+12%2B;Tip%3A+cachea+Gradle+en+Actions+para+builds+m%C3%A1s+r%C3%A1pidos;Tip%3A+StateFlow+%2B+Compose+%3D+estado+reactivo+sin+dolor;Tip%3A+Clang+%2B+LLD+compilan+kernels+mucho+m%C3%A1s+r%C3%A1pido;Tip%3A+remember+y+derivedStateOf+evitan+recomposiciones" alt="texto animado"/>
 
-<br/>
-
-<img src="https://readme-jokes.vercel.app/api?theme=radical&hideBorder&bgColor=1a1110&textColor=e7bdb7&borderColor=930009" alt="Chiste de programadores aleatorio"/>
 
 </div>
 
@@ -162,7 +159,7 @@
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e0_fe0f/512.gif" width="32" align="center" alt=""/> Tech stack
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&height=14&color=0:0d1117,50:dc0000,100:0d1117&animation=fadeIn" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
@@ -182,7 +179,7 @@
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="32" align="center" alt=""/> Zona otaku
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&height=14&color=0:0d1117,50:dc0000,100:0d1117&animation=fadeIn" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
@@ -240,7 +237,7 @@
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ca/512.gif" width="32" align="center" alt=""/> GitHub stats
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&height=14&color=0:0d1117,50:dc0000,100:0d1117&animation=fadeIn" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
@@ -248,20 +245,17 @@
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=JGRyuuTB&show_icons=true&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7&rank_icon=github&disable_animations=false" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JGRyuuTB&layout=compact&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&text_color=e7bdb7&disable_animations=false" alt="Top languages"/>
+<img src="assets/stats.svg" width="400" alt="Estadísticas de GitHub"/>
+<img src="assets/languages.svg" width="400" alt="Lenguajes más usados"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=JGRyuuTB&hide_border=true&border_radius=22&background=1a1110&ring=dc0000&fire=dc0000&currStreakLabel=ffb4a9&sideLabels=e7bdb7&currStreakNum=ffffff&sideNums=ffffff&dates=a08c89&stroke=534341" alt="GitHub streak"/>
+<img src="assets/streak.svg" width="820" alt="Racha de contribuciones"/>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JGRyuuTB&bg_color=0d1117&color=e7bdb7&line=dc0000&point=ffffff&area=true&area_color=dc0000&hide_border=true&title_color=ffb4a9" alt="Contribution graph"/>
+<img src="assets/activity.svg" width="820" alt="Actividad de los últimos 30 días"/>
 
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=JGRyuuTB&theme=onedark&no-frame=true&no-bg=true&margin-w=14&row=1&column=7" alt="Trofeos"/>
 
 </div>
 
@@ -269,7 +263,7 @@
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f40d/512.gif" width="32" align="center" alt=""/> Snake
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&height=14&color=0:0d1117,50:dc0000,100:0d1117&animation=fadeIn" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
@@ -281,7 +275,7 @@
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ec/512.gif" width="32" align="center" alt=""/> Conectemos
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&height=14&color=0:0d1117,50:dc0000,100:0d1117&animation=fadeIn" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
