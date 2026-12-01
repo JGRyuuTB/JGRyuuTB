@@ -6,7 +6,7 @@
 
 <img src="https://github.com/JGRyuuTB/JGRyuuTB/raw/main/logo-dragon.png" alt="JG Ryuu dragon logo" width="160"/>
 
-# <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="38" align="center"/> Hola, soy Waguri Ryu <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="38" align="center"/>
+# <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="38" align="center" alt=""/> Hola, soy Waguri Ryu <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="38" align="center" alt=""/>
 
 <a href="https://github.com/JGRyuuTB">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=FFB4A9&center=true&vCenter=true&width=740&lines=Android+developer+%C2%B7+Kotlin+%26+Compose;Material+You+%26+Pixel-style+apps;Custom+Android+kernels+for+Miatoll;Automating+everything+with+GitHub+Actions;Nakama+primero%2C+commits+despu%C3%A9s" alt="texto animado"/>
@@ -14,27 +14,27 @@
 
 <br/>
 
-<a href="https://t.me/JG_ryuu"><img src="https://img.shields.io/badge/Telegram-@JG__ryuu-dc0000?style=flat&labelColor=0d1117&logo=telegram&logoColor=white"/></a>
-<a href="https://t.me/dragonsbastion"><img src="https://img.shields.io/badge/Canal-Dragon's%20Bastion-dc0000?style=flat&labelColor=0d1117&logo=telegram&logoColor=white"/></a>
-<img src="https://komarev.com/ghpvc/?username=JGRyuuTB&style=flat&color=dc0000&label=PROFILE+VIEWS"/>
+<a href="https://t.me/JG_ryuu"><img src="https://img.shields.io/badge/Telegram-@JG__ryuu-dc0000?style=flat&labelColor=0d1117&logo=telegram&logoColor=white" alt="Telegram @JG_ryuu"/></a>
+<a href="https://t.me/dragonsbastion"><img src="https://img.shields.io/badge/Canal-Dragon's%20Bastion-dc0000?style=flat&labelColor=0d1117&logo=telegram&logoColor=white" alt="Canal Dragon's Bastion"/></a>
+<img src="https://komarev.com/ghpvc/?username=JGRyuuTB&style=flat&color=dc0000&label=PROFILE+VIEWS" alt="Visitas al perfil"/>
 
 <br/>
 
-<img src="https://img.shields.io/github/followers/JGRyuuTB?style=flat&logo=github&logoColor=white&labelColor=0d1117&color=dc0000"/>
-<img src="https://img.shields.io/github/stars/JGRyuuTB/Pixel-Gallery?style=flat&logo=github&logoColor=white&labelColor=0d1117&color=dc0000&label=Pixel-Gallery%20%E2%98%85"/>
-<img src="https://img.shields.io/github/last-commit/JGRyuuTB/ZERO-002-RTX-Kernel?style=flat&labelColor=0d1117&color=dc0000&label=Kernel%20last%20commit"/>
+<img src="https://img.shields.io/github/followers/JGRyuuTB?style=flat&logo=github&logoColor=white&labelColor=0d1117&color=dc0000" alt="Seguidores en GitHub"/>
+<img src="https://img.shields.io/github/stars/JGRyuuTB/Pixel-Gallery?style=flat&logo=github&logoColor=white&labelColor=0d1117&color=dc0000&label=Pixel-Gallery%20%E2%98%85" alt="Estrellas de Pixel-Gallery"/>
+<img src="https://img.shields.io/github/last-commit/JGRyuuTB/ZERO-002-RTX-Kernel?style=flat&labelColor=0d1117&color=dc0000&label=Kernel%20last%20commit" alt="Último commit del kernel"/>
 
 <br/><br/>
 
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="28"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="28"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="28" alt=""/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="28" alt=""/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="28" alt=""/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="28" alt=""/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="28" alt=""/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="28" alt=""/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="28" alt=""/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="28" alt=""/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="28" alt=""/>
 
 <br/><br/>
 
 <!--REPOS_START-->
-<a href="https://github.com/JGRyuuTB/aurora-player"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=aurora-player&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7"/></a>
-<a href="https://github.com/JGRyuuTB/ZeroTK"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=ZeroTK&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7"/></a>
-<a href="https://github.com/JGRyuuTB/ZERO-002-RTX-Kernel"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=ZERO-002-RTX-Kernel&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7"/></a>
-<a href="https://github.com/JGRyuuTB/Pixel-Gallery"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=Pixel-Gallery&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7"/></a>
+<a href="https://github.com/JGRyuuTB/aurora-player"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=aurora-player&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7" alt=""/></a>
+<a href="https://github.com/JGRyuuTB/ZeroTK"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=ZeroTK&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7" alt=""/></a>
+<a href="https://github.com/JGRyuuTB/ZERO-002-RTX-Kernel"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=ZERO-002-RTX-Kernel&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7" alt=""/></a>
+<a href="https://github.com/JGRyuuTB/Pixel-Gallery"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=Pixel-Gallery&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7" alt=""/></a>
 <!--REPOS_END-->
 
 <br/><br/>
@@ -59,7 +59,7 @@
 
 <a id="sobre-mi"></a>
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f432/512.gif" width="32" align="center"/> Sobre mí
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f432/512.gif" width="32" align="center" alt=""/> Sobre mí
 
 <img src="https://capsule-render.vercel.app/api?type=rounded&height=14&color=0:0d1117,50:dc0000,100:0d1117&animation=fadeIn" width="100%" alt=""/>
 
@@ -69,30 +69,30 @@
 
 </div>
 
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4f1/512.gif" width="22" align="center"/> Creo **apps Android** con **Kotlin** y **Jetpack Compose**, con estilo nativo de Pixel.
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4f1/512.gif" width="22" align="center" alt=""/> Creo **apps Android** con **Kotlin** y **Jetpack Compose**, con estilo nativo de Pixel.
 
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3a8/512.gif" width="22" align="center"/> Obsesionado con **Material You / Material Design 3**, UI limpia y animaciones suaves.
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3a8/512.gif" width="22" align="center" alt=""/> Obsesionado con **Material You / Material Design 3**, UI limpia y animaciones suaves.
 
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2699_fe0f/512.gif" width="22" align="center"/> Todo lo que hago se compila y publica con **GitHub Actions**.
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2699_fe0f/512.gif" width="22" align="center" alt=""/> Todo lo que hago se compila y publica con **GitHub Actions**.
 
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4e3/512.gif" width="22" align="center"/> Novedades de mis proyectos en [**Dragon's Bastion**](https://t.me/dragonsbastion).
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4e3/512.gif" width="22" align="center" alt=""/> Novedades de mis proyectos en [**Dragon's Bastion**](https://t.me/dragonsbastion).
 
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ac/512.gif" width="22" align="center"/> Español · English
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ac/512.gif" width="22" align="center" alt=""/> Español · English
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/🐉-Dragon%20Mode%20ON-dc0000?style=flat&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/📍-Android%20%26%20Kernel-930009?style=flat&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/🌸-Anime%20Lover-ffb4a9?style=flat&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/🎧-Lo--fi%20%26%20Code-e7bdb7?style=flat&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/☕-Powered%20by%20Caffeine-534341?style=flat&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/%F0%9F%90%89-Dragon%20Mode%20ON-dc0000?style=flat&labelColor=0d1117" alt="Dragon Mode ON"/>
+<img src="https://img.shields.io/badge/%F0%9F%93%8D-Android%20%26%20Kernel-930009?style=flat&labelColor=0d1117" alt="Android &amp; Kernel"/>
+<img src="https://img.shields.io/badge/%F0%9F%8C%B8-Anime%20Lover-ffb4a9?style=flat&labelColor=0d1117" alt="Anime Lover"/>
+<img src="https://img.shields.io/badge/%F0%9F%8E%A7-Lo--fi%20%26%20Code-e7bdb7?style=flat&labelColor=0d1117" alt="Lo-fi &amp; Code"/>
+<img src="https://img.shields.io/badge/%E2%98%95-Powered%20by%20Caffeine-534341?style=flat&labelColor=0d1117" alt="Powered by Caffeine"/>
 
 </div>
 
 
 <a id="material-you"></a>
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3a8/512.gif" width="32" align="center"/> Material You
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3a8/512.gif" width="32" align="center" alt=""/> Material You
 
 <img src="https://capsule-render.vercel.app/api?type=rounded&height=14&color=0:0d1117,50:dc0000,100:0d1117&animation=fadeIn" width="100%" alt=""/>
 
@@ -102,22 +102,22 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Primary-FFB4A9-ffb4a9?style=flat&labelColor=690003"/>
-<img src="https://img.shields.io/badge/Container-930009-930009?style=flat&labelColor=690003"/>
-<img src="https://img.shields.io/badge/Secondary-E7BDB7-e7bdb7?style=flat&labelColor=442926"/>
-<img src="https://img.shields.io/badge/Tertiary-E1C38C-e1c38c?style=flat&labelColor=402d04"/>
-<img src="https://img.shields.io/badge/Surface-1A1110-1a1110?style=flat&labelColor=271d1c"/>
-<img src="https://img.shields.io/badge/Variant-534341-534341?style=flat&labelColor=271d1c"/>
-<img src="https://img.shields.io/badge/Outline-A08C89-a08c89?style=flat&labelColor=271d1c"/>
+<img src="https://img.shields.io/badge/Primary-FFB4A9-ffb4a9?style=flat&labelColor=690003" alt="Primary FFB4A9"/>
+<img src="https://img.shields.io/badge/Container-930009-930009?style=flat&labelColor=690003" alt="Container 930009"/>
+<img src="https://img.shields.io/badge/Secondary-E7BDB7-e7bdb7?style=flat&labelColor=442926" alt="Secondary E7BDB7"/>
+<img src="https://img.shields.io/badge/Tertiary-E1C38C-e1c38c?style=flat&labelColor=402d04" alt="Tertiary E1C38C"/>
+<img src="https://img.shields.io/badge/Surface-1A1110-1a1110?style=flat&labelColor=271d1c" alt="Surface 1A1110"/>
+<img src="https://img.shields.io/badge/Variant-534341-534341?style=flat&labelColor=271d1c" alt="Variant 534341"/>
+<img src="https://img.shields.io/badge/Outline-A08C89-a08c89?style=flat&labelColor=271d1c" alt="Outline A08C89"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/✦%20Filled-button-ffb4a9?style=flat&labelColor=ffb4a9"/>
-<img src="https://img.shields.io/badge/Tonal-button-93000a?style=flat&labelColor=930009"/>
-<img src="https://img.shields.io/badge/Outlined-button-0d1117?style=flat&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/＋-FAB-ffb4a9?style=flat&labelColor=930009"/>
-<img src="https://img.shields.io/badge/Chip-Assist-271d1c?style=flat&labelColor=271d1c"/>
-<img src="https://img.shields.io/badge/Chip-Filter-534341?style=flat&labelColor=534341"/>
+<img src="https://img.shields.io/badge/%E2%9C%A6%20Filled-button-ffb4a9?style=flat&labelColor=ffb4a9" alt="Filled button"/>
+<img src="https://img.shields.io/badge/Tonal-button-93000a?style=flat&labelColor=930009" alt="Tonal button"/>
+<img src="https://img.shields.io/badge/Outlined-button-0d1117?style=flat&labelColor=0d1117" alt="Outlined button"/>
+<img src="https://img.shields.io/badge/%EF%BC%8B-FAB-ffb4a9?style=flat&labelColor=930009" alt="FAB"/>
+<img src="https://img.shields.io/badge/Chip-Assist-271d1c?style=flat&labelColor=271d1c" alt="Chip Assist"/>
+<img src="https://img.shields.io/badge/Chip-Filter-534341?style=flat&labelColor=534341" alt="Chip Filter"/>
 
 <br/><br/>
 
@@ -127,17 +127,22 @@
 
 <a id="mensajes"></a>
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ab/512.gif" width="32" align="center"/> Mensajes aleatorios
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ab/512.gif" width="32" align="center" alt=""/> Mensajes aleatorios
 
 <img src="https://capsule-render.vercel.app/api?type=rounded&height=14&color=0:0d1117,50:dc0000,100:0d1117&animation=fadeIn" width="100%" alt=""/>
 
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center"/> **No es un bug, es un arco de desarrollo de personaje.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Nakama primero, commits después.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
+
+<br/>
+
+<!--WAIFU_START-->
+<!--WAIFU_END-->
 
 <br/>
 
@@ -155,27 +160,27 @@
 
 <a id="stack"></a>
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e0_fe0f/512.gif" width="32" align="center"/> Tech stack
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e0_fe0f/512.gif" width="32" align="center" alt=""/> Tech stack
 
 <img src="https://capsule-render.vercel.app/api?type=rounded&height=14&color=0:0d1117,50:dc0000,100:0d1117&animation=fadeIn" width="100%" alt=""/>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,python,linux,c,bash,gradle,githubactions,git,github,vscode&theme=dark&perline=11"/>
+<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,python,linux,c,bash,gradle,githubactions,git,github,vscode&theme=dark&perline=11" alt="Tecnologías: Kotlin, Android Studio, Python, Linux, C, Bash, Gradle, GitHub Actions, Git, GitHub, VS Code"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Jetpack%20Compose-1a1110?style=flat&labelColor=1a1110&logo=jetpackcompose&logoColor=dc0000"/>
-<img src="https://img.shields.io/badge/Material%20You-1a1110?style=flat&labelColor=1a1110&logo=materialdesign&logoColor=dc0000"/>
-<img src="https://img.shields.io/badge/Android-1a1110?style=flat&labelColor=1a1110&logo=android&logoColor=dc0000"/>
-<img src="https://img.shields.io/badge/Clang%20%2F%20LLVM-1a1110?style=flat&labelColor=1a1110&logo=llvm&logoColor=dc0000"/>
-<img src="https://img.shields.io/badge/Termux-1a1110?style=flat&labelColor=1a1110&logo=gnometerminal&logoColor=dc0000"/>
+<img src="https://img.shields.io/badge/Jetpack%20Compose-1a1110?style=flat&labelColor=1a1110&logo=jetpackcompose&logoColor=dc0000" alt="Jetpack Compose"/>
+<img src="https://img.shields.io/badge/Material%20You-1a1110?style=flat&labelColor=1a1110&logo=materialdesign&logoColor=dc0000" alt="Material You"/>
+<img src="https://img.shields.io/badge/Android-1a1110?style=flat&labelColor=1a1110&logo=android&logoColor=dc0000" alt="Android"/>
+<img src="https://img.shields.io/badge/Clang%20%2F%20LLVM-1a1110?style=flat&labelColor=1a1110&logo=llvm&logoColor=dc0000" alt="Clang / LLVM"/>
+<img src="https://img.shields.io/badge/Termux-1a1110?style=flat&labelColor=1a1110&logo=gnometerminal&logoColor=dc0000" alt="Termux"/>
 
 </div>
 
 <a id="otaku"></a>
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="32" align="center"/> Zona otaku
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="32" align="center" alt=""/> Zona otaku
 
 <img src="https://capsule-render.vercel.app/api?type=rounded&height=14&color=0:0d1117,50:dc0000,100:0d1117&animation=fadeIn" width="100%" alt=""/>
 
@@ -185,14 +190,14 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Crunchyroll-1a1110?style=flat&labelColor=1a1110&logo=crunchyroll&logoColor=dc0000"/>
-<img src="https://img.shields.io/badge/MyAnimeList-1a1110?style=flat&labelColor=1a1110&logo=myanimelist&logoColor=dc0000"/>
-<img src="https://img.shields.io/badge/Shonen-Mode%20ON-dc0000?style=flat&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/Opening-Skip%3F%20Never-930009?style=flat&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/Crunchyroll-1a1110?style=flat&labelColor=1a1110&logo=crunchyroll&logoColor=dc0000" alt="Crunchyroll"/>
+<img src="https://img.shields.io/badge/MyAnimeList-1a1110?style=flat&labelColor=1a1110&logo=myanimelist&logoColor=dc0000" alt="MyAnimeList"/>
+<img src="https://img.shields.io/badge/Shonen-Mode%20ON-dc0000?style=flat&labelColor=0d1117" alt="Shonen Mode ON"/>
+<img src="https://img.shields.io/badge/Opening-Skip%3F%20Never-930009?style=flat&labelColor=0d1117" alt="Opening Skip Never"/>
 
 <br/><br/>
 
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3a7/512.gif" width="34"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3ae/512.gif" width="34"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4bb/512.gif" width="34"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="34"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="34"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f319/512.gif" width="34"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2b50/512.gif" width="34"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="34"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="34"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="34"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3a7/512.gif" width="34" alt=""/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3ae/512.gif" width="34" alt=""/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4bb/512.gif" width="34" alt=""/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="34" alt=""/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="34" alt=""/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f319/512.gif" width="34" alt=""/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2b50/512.gif" width="34" alt=""/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="34" alt=""/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="34" alt=""/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="34" alt=""/>
 
 </div>
 
@@ -233,7 +238,7 @@
 
 <a id="stats"></a>
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ca/512.gif" width="32" align="center"/> GitHub stats
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ca/512.gif" width="32" align="center" alt=""/> GitHub stats
 
 <img src="https://capsule-render.vercel.app/api?type=rounded&height=14&color=0:0d1117,50:dc0000,100:0d1117&animation=fadeIn" width="100%" alt=""/>
 
@@ -262,7 +267,7 @@
 
 <a id="snake"></a>
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f40d/512.gif" width="32" align="center"/> Snake
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f40d/512.gif" width="32" align="center" alt=""/> Snake
 
 <img src="https://capsule-render.vercel.app/api?type=rounded&height=14&color=0:0d1117,50:dc0000,100:0d1117&animation=fadeIn" width="100%" alt=""/>
 
@@ -274,14 +279,14 @@
 
 <a id="contacto"></a>
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ec/512.gif" width="32" align="center"/> Conectemos
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ec/512.gif" width="32" align="center" alt=""/> Conectemos
 
 <img src="https://capsule-render.vercel.app/api?type=rounded&height=14&color=0:0d1117,50:dc0000,100:0d1117&animation=fadeIn" width="100%" alt=""/>
 
 <div align="center">
 
-<a href="https://t.me/JG_ryuu"><img src="https://img.shields.io/badge/Message%20me-Telegram-dc0000?style=flat&labelColor=0d1117&logo=telegram&logoColor=white"/></a>
-<a href="https://t.me/dragonsbastion"><img src="https://img.shields.io/badge/Join-Dragon's%20Bastion-930009?style=flat&labelColor=0d1117&logo=telegram&logoColor=white"/></a>
+<a href="https://t.me/JG_ryuu"><img src="https://img.shields.io/badge/Message%20me-Telegram-dc0000?style=flat&labelColor=0d1117&logo=telegram&logoColor=white" alt="Message me Telegram"/></a>
+<a href="https://t.me/dragonsbastion"><img src="https://img.shields.io/badge/Join-Dragon's%20Bastion-930009?style=flat&labelColor=0d1117&logo=telegram&logoColor=white" alt="Join Dragon's Bastion"/></a>
 
 <br/><br/>
 
@@ -289,16 +294,16 @@
 
 <br/>
 
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="32"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="32"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="32"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="32"/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="32"/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="32" alt=""/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="32" alt=""/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="32" alt=""/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="32" alt=""/> <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="32" alt=""/>
 
 <br/><br/>
 
 <img src="https://github.com/JGRyuuTB/JGRyuuTB/raw/main/logo-dragon.png" alt="JG Ryuu" width="90"/>
 
-**Forjado con** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="22" align="center"/> **por JG Ryuu**
+**Forjado con** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="22" align="center" alt=""/> **por JG Ryuu**
 
-<a href="#"><img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F-Volver%20arriba-930009?style=flat&labelColor=1a1110"/></a>
+<a href="#"><img src="https://img.shields.io/badge/%E2%AC%86%EF%B8%8F-Volver%20arriba-930009?style=flat&labelColor=1a1110" alt="Volver arriba"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:dc0000,50:5c0000,100:0d1117&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:dc0000,50:5c0000,100:0d1117&animation=fadeIn" width="100%" alt=""/>
 
 </div>
