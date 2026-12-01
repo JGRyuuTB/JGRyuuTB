@@ -4,7 +4,7 @@
 Bloques (entre marcadores HTML):
   RANDOM -> mensaje aleatorio
   REPOS  -> tarjetas de repos destacados (SVG propios en assets/)
-  WAIFU  -> imagenes aleatorias (solo categorias SFW de waifu.pics)
+  WAIFU  -> imagenes aleatorias (nekos.best, 100% SFW)
 
 Los fallos de red NO rompen el workflow, pero se muestran como avisos
 (::warning::) en la pestana Actions y se conserva el contenido anterior.
@@ -45,8 +45,8 @@ MESSAGES = [
     "Cada línea de código es un paso hacia el siguiente arco.",
     "Debuggear de madrugada: arco de entrenamiento activado.",
 ]
-WAIFU_CATEGORIES = ["waifu", "neko", "shinobu", "megumin", "smile", "happy", "wave", "dance"]
-WAIFU_HOST = "i.waifu.pics"
+NEKOS_CATEGORIES = ["waifu", "neko", "kitsune"]  # nekos.best: 100% SFW
+NEKOS_HOST = "nekos.best"
 
 
 def warn(msg):
@@ -87,31 +87,46 @@ def featured_repos(text, featured):
     return replace_block(text, "REPOS", cards_html)
 
 
+def _https_host(url, host):
+    p = urllib.parse.urlparse(url)
+    return p.scheme == "https" and (p.hostname == host or (p.hostname or "").endswith("." + host))
+
+
 def waifus(text):
+    """Imagenes aleatorias de nekos.best (una sola llamada, todas SFW)."""
     count = int(os.environ.get("WAIFU_COUNT", "3"))
-    urls = []
-    for cat in random.sample(WAIFU_CATEGORIES, count):
-        try:
-            data = http_json(
-                f"https://api.waifu.pics/sfw/{cat}",
-                {"User-Agent": "Mozilla/5.0"},
-                timeout=15,
-            )
-            url = data["url"]
-            # Solo aceptamos https y el host esperado (se inyecta en HTML).
-            parsed = urllib.parse.urlparse(url)
-            if parsed.scheme != "https" or parsed.hostname != WAIFU_HOST:
-                raise ValueError(f"URL inesperada: {url}")
-            urls.append(url)
-        except (urllib.error.URLError, TimeoutError, ValueError, KeyError) as e:
-            warn(f"waifu.pics ({cat}) falló: {e}")
-    if len(urls) != count:
-        warn(f"Solo se obtuvieron {len(urls)}/{count} imágenes; se conservan las anteriores")
+    cat = random.choice(NEKOS_CATEGORIES)
+    try:
+        data = http_json(
+            f"https://{NEKOS_HOST}/api/v2/{cat}?amount={count}",
+            {"User-Agent": "profile-readme-updater"},
+            timeout=15,
+        )
+        results = data["results"]
+    except (urllib.error.URLError, TimeoutError, ValueError, KeyError) as e:
+        warn(f"nekos.best ({cat}) falló: {e}")
         return text
-    imgs = "\n".join(
-        f'<img src="{html.escape(u, quote=True)}" height="240" alt="Imagen aleatoria"/>' for u in urls
-    )
-    return replace_block(text, "WAIFU", imgs)
+
+    items = []
+    for r in results:
+        try:
+            url = r["url"]
+            if not _https_host(url, NEKOS_HOST):  # se inyecta en HTML: solo hosts esperados
+                raise ValueError(f"URL inesperada: {url}")
+            artist = html.escape(str(r.get("artist_name") or "desconocido"), quote=True)
+            href = r.get("artist_href") or r.get("source_url") or ""
+            img = (f'<img src="{html.escape(url, quote=True)}" height="240" '
+                   f'alt="Arte de {artist}" title="Arte de {artist}"/>')
+            if href.startswith("https://"):
+                img = f'<a href="{html.escape(href, quote=True)}">{img}</a>'
+            items.append(img)
+        except (KeyError, ValueError, TypeError) as e:
+            warn(f"Resultado de nekos.best descartado: {e}")
+    if len(items) != count:
+        warn(f"Solo se obtuvieron {len(items)}/{count} imágenes; se conservan las anteriores")
+        return text
+    credit = '<br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>'
+    return replace_block(text, "WAIFU", "\n".join(items) + "\n" + credit)
 
 
 def main():
