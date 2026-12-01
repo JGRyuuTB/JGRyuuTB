@@ -31,10 +31,10 @@
 <br/><br/>
 
 <!--REPOS_START-->
-<a href="https://github.com/JGRyuuTB/aurora-player"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=aurora-player&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7" alt=""/></a>
-<a href="https://github.com/JGRyuuTB/ZeroTK"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=ZeroTK&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7" alt=""/></a>
-<a href="https://github.com/JGRyuuTB/ZERO-002-RTX-Kernel"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=ZERO-002-RTX-Kernel&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7" alt=""/></a>
-<a href="https://github.com/JGRyuuTB/Pixel-Gallery"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=Pixel-Gallery&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7" alt=""/></a>
+<a href="https://github.com/JGRyuuTB/aurora-player"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=aurora-player&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7" alt="aurora-player"/></a>
+<a href="https://github.com/JGRyuuTB/Pixel-Gallery"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=Pixel-Gallery&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7" alt="Pixel-Gallery"/></a>
+<a href="https://github.com/JGRyuuTB/ZeroTK"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=ZeroTK&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7" alt="ZeroTK"/></a>
+<a href="https://github.com/JGRyuuTB/ZERO-002-RTX-Kernel"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JGRyuuTB&repo=ZERO-002-RTX-Kernel&theme=react&hide_border=true&border_radius=22&bg_color=1a1110&title_color=ffb4a9&icon_color=dc0000&text_color=e7bdb7" alt="ZERO-002-RTX-Kernel"/></a>
 <!--REPOS_END-->
 
 <br/><br/>
@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Nakama primero, commits después.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/> **Material You: porque hasta las apps merecen un glow up.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
