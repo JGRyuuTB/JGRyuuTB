@@ -31,10 +31,10 @@
 <br/><br/>
 
 <!--REPOS_START-->
-<a href="https://github.com/JGRyuuTB/Pixel-Gallery"><img src="assets/repo-Pixel-Gallery.svg" width="400" alt="Pixel-Gallery"/></a>
-<a href="https://github.com/JGRyuuTB/aurora-player"><img src="assets/repo-aurora-player.svg" width="400" alt="aurora-player"/></a>
-<a href="https://github.com/JGRyuuTB/ZeroTK"><img src="assets/repo-ZeroTK.svg" width="400" alt="ZeroTK"/></a>
 <a href="https://github.com/JGRyuuTB/ZERO-002-RTX-Kernel"><img src="assets/repo-ZERO-002-RTX-Kernel.svg" width="400" alt="ZERO-002-RTX-Kernel"/></a>
+<a href="https://github.com/JGRyuuTB/aurora-player"><img src="assets/repo-aurora-player.svg" width="400" alt="aurora-player"/></a>
+<a href="https://github.com/JGRyuuTB/Pixel-Gallery"><img src="assets/repo-Pixel-Gallery.svg" width="400" alt="Pixel-Gallery"/></a>
+<a href="https://github.com/JGRyuuTB/ZeroTK"><img src="assets/repo-ZeroTK.svg" width="400" alt="ZeroTK"/></a>
 <!--REPOS_END-->
 
 <br/><br/>
@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **El código limpio es el verdadero final feliz.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **No es un bug, es un arco de desarrollo de personaje.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/82358785"><img src="https://nekos.best/api/v2/waifu/fa1c7b9e-0c66-4ccf-9a58-def306e036a2.png" height="240" alt="Arte de ẅata" title="Arte de ẅata"/></a>
-<a href="https://www.pixiv.net/en/users/326161"><img src="https://nekos.best/api/v2/waifu/15b45a51-dca4-44da-a69b-b85911bc86aa.png" height="240" alt="Arte de SAE^2" title="Arte de SAE^2"/></a>
-<a href="https://twitter.com/mrcosmoov"><img src="https://nekos.best/api/v2/waifu/2fddce0a-50ff-4e37-89e2-7ce36f1148fd.png" height="240" alt="Arte de mrcosmoov" title="Arte de mrcosmoov"/></a>
+<a href="https://www.pixiv.net/en/users/27352652"><img src="https://nekos.best/api/v2/waifu/c4dd5671-2cb6-467d-9286-945e818b3a2a.png" height="240" alt="Arte de 蒼" title="Arte de 蒼"/></a>
+<a href="https://www.pixiv.net/en/users/34188767"><img src="https://nekos.best/api/v2/waifu/76bdd123-0384-4f51-a908-55f3bfe9a28b.png" height="240" alt="Arte de みず" title="Arte de みず"/></a>
+<a href="https://twitter.com/crocell55"><img src="https://nekos.best/api/v2/waifu/4c851b5d-6d99-4588-837c-74d64b8c067f.png" height="240" alt="Arte de crocell55" title="Arte de crocell55"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 

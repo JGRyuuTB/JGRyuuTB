@@ -4,9 +4,9 @@
 <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
 <rect x="24" y="26" width="4" height="18" rx="2" fill="#dc0000"/>
 <text x="36" y="41" font-size="17" font-weight="700" fill="#ffb4a9" text-anchor="start">Stats de JGRyuuTB</text>
-<text x="28" y="78" font-size="22" font-weight="700" fill="#ffb4a9" text-anchor="start">3</text>
+<text x="28" y="78" font-size="22" font-weight="700" fill="#ffb4a9" text-anchor="start">4</text>
 <text x="28" y="94" font-size="12" font-weight="400" fill="#a08c89" text-anchor="start">Estrellas</text>
-<text x="218" y="78" font-size="22" font-weight="700" fill="#ffb4a9" text-anchor="start">274</text>
+<text x="218" y="78" font-size="22" font-weight="700" fill="#ffb4a9" text-anchor="start">276</text>
 <text x="218" y="94" font-size="12" font-weight="400" fill="#a08c89" text-anchor="start">Commits (12 meses)</text>
 <text x="28" y="124" font-size="22" font-weight="700" fill="#ffb4a9" text-anchor="start">3</text>
 <text x="28" y="140" font-size="12" font-weight="400" fill="#a08c89" text-anchor="start">Pull requests</text>
