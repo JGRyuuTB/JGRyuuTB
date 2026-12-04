@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **No es un bug, es un arco de desarrollo de personaje.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Hoy toca entrenar: un commit más y subo de nivel.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/27352652"><img src="https://nekos.best/api/v2/waifu/c4dd5671-2cb6-467d-9286-945e818b3a2a.png" height="240" alt="Arte de 蒼" title="Arte de 蒼"/></a>
-<a href="https://www.pixiv.net/en/users/34188767"><img src="https://nekos.best/api/v2/waifu/76bdd123-0384-4f51-a908-55f3bfe9a28b.png" height="240" alt="Arte de みず" title="Arte de みず"/></a>
-<a href="https://twitter.com/crocell55"><img src="https://nekos.best/api/v2/waifu/4c851b5d-6d99-4588-837c-74d64b8c067f.png" height="240" alt="Arte de crocell55" title="Arte de crocell55"/></a>
+<a href="https://www.pixiv.net/en/users/17633235"><img src="https://nekos.best/api/v2/waifu/ec71cbaa-1cb7-4867-bda1-dc8426131a37.png" height="240" alt="Arte de 黒白 カナエ" title="Arte de 黒白 カナエ"/></a>
+<a href="https://twitter.com/xyunrx"><img src="https://nekos.best/api/v2/waifu/46da7337-caae-4e49-88ea-07ce59ca3942.png" height="240" alt="Arte de xyun" title="Arte de xyun"/></a>
+<a href="https://twitter.com/visitofsiki"><img src="https://nekos.best/api/v2/waifu/32ac992a-543c-404d-a8fe-62d9fd786887.png" height="240" alt="Arte de visitofsiki" title="Arte de visitofsiki"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
