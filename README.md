@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Hoy toca entrenar: un commit más y subo de nivel.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/> **Dattebayo: Gradle sync terminado.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/17633235"><img src="https://nekos.best/api/v2/waifu/ec71cbaa-1cb7-4867-bda1-dc8426131a37.png" height="240" alt="Arte de 黒白 カナエ" title="Arte de 黒白 カナエ"/></a>
-<a href="https://twitter.com/xyunrx"><img src="https://nekos.best/api/v2/waifu/46da7337-caae-4e49-88ea-07ce59ca3942.png" height="240" alt="Arte de xyun" title="Arte de xyun"/></a>
-<a href="https://twitter.com/visitofsiki"><img src="https://nekos.best/api/v2/waifu/32ac992a-543c-404d-a8fe-62d9fd786887.png" height="240" alt="Arte de visitofsiki" title="Arte de visitofsiki"/></a>
+<a href="https://www.pixiv.net/en/users/15845619"><img src="https://nekos.best/api/v2/waifu/3caec601-0513-4c22-bb5a-74bf95cfd33f.png" height="240" alt="Arte de 香川悠作" title="Arte de 香川悠作"/></a>
+<a href="https://www.pixiv.net/en/users/115914341"><img src="https://nekos.best/api/v2/waifu/ddcc7821-aed3-4ee3-8213-9427378c848b.png" height="240" alt="Arte de Yireh" title="Arte de Yireh"/></a>
+<a href="https://www.pixiv.net/en/users/25213197"><img src="https://nekos.best/api/v2/waifu/85a017b7-d3ca-4019-9ccd-ea0753df1996.png" height="240" alt="Arte de 桜田なな" title="Arte de 桜田なな"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
