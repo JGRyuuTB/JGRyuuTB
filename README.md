@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **Plot twist: el bug estaba en el kernel.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/> **Refactorizar es mi técnica secreta.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/27549177"><img src="https://nekos.best/api/v2/neko/f7c357d2-1dc0-446c-9c69-51bcc4c93335.png" height="240" alt="Arte de 我就是你的派大星" title="Arte de 我就是你的派大星"/></a>
-<a href="https://www.pixiv.net/en/users/15681279"><img src="https://nekos.best/api/v2/neko/96556b87-13d4-4f58-8543-a2584030e035.png" height="240" alt="Arte de アサハル" title="Arte de アサハル"/></a>
-<a href="https://www.pixiv.net/en/users/71992786"><img src="https://nekos.best/api/v2/neko/2fd7d630-0bcd-4e57-9678-fda3e4297f24.png" height="240" alt="Arte de よくと" title="Arte de よくと"/></a>
+<a href="https://www.pixiv.net/en/users/14380777"><img src="https://nekos.best/api/v2/waifu/81aed09c-950f-445f-b603-f59b28ee1f20.png" height="240" alt="Arte de とき" title="Arte de とき"/></a>
+<a href="https://twitter.com/Mea_Yashiroma"><img src="https://nekos.best/api/v2/waifu/35d3f8fd-4900-4c91-a9b5-4494fa85d760.png" height="240" alt="Arte de 夜白魔メア" title="Arte de 夜白魔メア"/></a>
+<a href="https://www.pixiv.net/en/users/9675329"><img src="https://nekos.best/api/v2/waifu/486b7edc-bf59-4f44-97d5-3d45536c81f4.png" height="240" alt="Arte de たぬま" title="Arte de たぬま"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
