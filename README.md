@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Nakama primero, commits después.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **Plot twist: el bug estaba en el kernel.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/16899652"><img src="https://nekos.best/api/v2/neko/bbc735b5-5246-4479-9fff-e427a1d573bf.png" height="240" alt="Arte de sosoru" title="Arte de sosoru"/></a>
-<a href="https://www.pixiv.net/en/users/82002228"><img src="https://nekos.best/api/v2/neko/7e7d91ae-d984-42be-9e5a-92a3eb64574f.png" height="240" alt="Arte de あず葉" title="Arte de あず葉"/></a>
-<a href="https://twitter.com/gabogabo0414"><img src="https://nekos.best/api/v2/neko/490198ff-a2b2-423d-b853-5d2f5bd61eb0.png" height="240" alt="Arte de がぼ" title="Arte de がぼ"/></a>
+<a href="https://www.pixiv.net/en/users/27549177"><img src="https://nekos.best/api/v2/neko/f7c357d2-1dc0-446c-9c69-51bcc4c93335.png" height="240" alt="Arte de 我就是你的派大星" title="Arte de 我就是你的派大星"/></a>
+<a href="https://www.pixiv.net/en/users/15681279"><img src="https://nekos.best/api/v2/neko/96556b87-13d4-4f58-8543-a2584030e035.png" height="240" alt="Arte de アサハル" title="Arte de アサハル"/></a>
+<a href="https://www.pixiv.net/en/users/71992786"><img src="https://nekos.best/api/v2/neko/2fd7d630-0bcd-4e57-9678-fda3e4297f24.png" height="240" alt="Arte de よくと" title="Arte de よくと"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
