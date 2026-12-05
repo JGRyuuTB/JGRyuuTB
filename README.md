@@ -31,9 +31,9 @@
 <br/><br/>
 
 <!--REPOS_START-->
+<a href="https://github.com/JGRyuuTB/Pixel-Gallery"><img src="assets/repo-Pixel-Gallery.svg" width="400" alt="Pixel-Gallery"/></a>
 <a href="https://github.com/JGRyuuTB/ZERO-002-RTX-Kernel"><img src="assets/repo-ZERO-002-RTX-Kernel.svg" width="400" alt="ZERO-002-RTX-Kernel"/></a>
 <a href="https://github.com/JGRyuuTB/aurora-player"><img src="assets/repo-aurora-player.svg" width="400" alt="aurora-player"/></a>
-<a href="https://github.com/JGRyuuTB/Pixel-Gallery"><img src="assets/repo-Pixel-Gallery.svg" width="400" alt="Pixel-Gallery"/></a>
 <a href="https://github.com/JGRyuuTB/ZeroTK"><img src="assets/repo-ZeroTK.svg" width="400" alt="ZeroTK"/></a>
 <!--REPOS_END-->
 
@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/> **Dattebayo: Gradle sync terminado.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Nakama primero, commits después.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/15845619"><img src="https://nekos.best/api/v2/waifu/3caec601-0513-4c22-bb5a-74bf95cfd33f.png" height="240" alt="Arte de 香川悠作" title="Arte de 香川悠作"/></a>
-<a href="https://www.pixiv.net/en/users/115914341"><img src="https://nekos.best/api/v2/waifu/ddcc7821-aed3-4ee3-8213-9427378c848b.png" height="240" alt="Arte de Yireh" title="Arte de Yireh"/></a>
-<a href="https://www.pixiv.net/en/users/25213197"><img src="https://nekos.best/api/v2/waifu/85a017b7-d3ca-4019-9ccd-ea0753df1996.png" height="240" alt="Arte de 桜田なな" title="Arte de 桜田なな"/></a>
+<a href="https://www.pixiv.net/en/users/16899652"><img src="https://nekos.best/api/v2/neko/bbc735b5-5246-4479-9fff-e427a1d573bf.png" height="240" alt="Arte de sosoru" title="Arte de sosoru"/></a>
+<a href="https://www.pixiv.net/en/users/82002228"><img src="https://nekos.best/api/v2/neko/7e7d91ae-d984-42be-9e5a-92a3eb64574f.png" height="240" alt="Arte de あず葉" title="Arte de あず葉"/></a>
+<a href="https://twitter.com/gabogabo0414"><img src="https://nekos.best/api/v2/neko/490198ff-a2b2-423d-b853-5d2f5bd61eb0.png" height="240" alt="Arte de がぼ" title="Arte de がぼ"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
