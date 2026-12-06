@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="24" align="center" alt=""/> **Los mejores kernels se compilan con determinación.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center" alt=""/> **Hoy toca entrenar: un commit más y subo de nivel.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://twitter.com/amane_utata/"><img src="https://nekos.best/api/v2/kitsune/9460526e-9c86-46e6-8402-1f82c4d86f54.png" height="240" alt="Arte de 雨音うたた" title="Arte de 雨音うたた"/></a>
-<a href="https://twitter.com/gabiran_"><img src="https://nekos.best/api/v2/kitsune/461f0421-b5e1-4922-bf2e-f0315a795e95.png" height="240" alt="Arte de 我美蘭" title="Arte de 我美蘭"/></a>
-<a href="https://www.pixiv.net/en/users/7770460"><img src="https://nekos.best/api/v2/kitsune/fc02629e-aca0-488a-a885-1e8470a7aa57.png" height="240" alt="Arte de EJAMI" title="Arte de EJAMI"/></a>
+<a href="https://www.pixiv.net/en/users/541999"><img src="https://nekos.best/api/v2/kitsune/626d7447-247f-4a43-b6bb-600bfbc4e74e.png" height="240" alt="Arte de 幸奈ふな" title="Arte de 幸奈ふな"/></a>
+<a href="https://twitter.com/shironekoKFP"><img src="https://nekos.best/api/v2/kitsune/7d7b3b17-ae16-4a87-83d5-596a91e50e60.png" height="240" alt="Arte de しろねこKFP" title="Arte de しろねこKFP"/></a>
+<a href="https://www.pixiv.net/en/users/15354921"><img src="https://nekos.best/api/v2/kitsune/87a85d87-2087-4110-977b-f4c6aac1f9c2.png" height="240" alt="Arte de おきつね" title="Arte de おきつね"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
