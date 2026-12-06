@@ -31,9 +31,9 @@
 <br/><br/>
 
 <!--REPOS_START-->
+<a href="https://github.com/JGRyuuTB/aurora-player"><img src="assets/repo-aurora-player.svg" width="400" alt="aurora-player"/></a>
 <a href="https://github.com/JGRyuuTB/Pixel-Gallery"><img src="assets/repo-Pixel-Gallery.svg" width="400" alt="Pixel-Gallery"/></a>
 <a href="https://github.com/JGRyuuTB/ZERO-002-RTX-Kernel"><img src="assets/repo-ZERO-002-RTX-Kernel.svg" width="400" alt="ZERO-002-RTX-Kernel"/></a>
-<a href="https://github.com/JGRyuuTB/aurora-player"><img src="assets/repo-aurora-player.svg" width="400" alt="aurora-player"/></a>
 <a href="https://github.com/JGRyuuTB/ZeroTK"><img src="assets/repo-ZeroTK.svg" width="400" alt="ZeroTK"/></a>
 <!--REPOS_END-->
 
@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/> **Refactorizar es mi técnica secreta.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="24" align="center" alt=""/> **Los mejores kernels se compilan con determinación.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/14380777"><img src="https://nekos.best/api/v2/waifu/81aed09c-950f-445f-b603-f59b28ee1f20.png" height="240" alt="Arte de とき" title="Arte de とき"/></a>
-<a href="https://twitter.com/Mea_Yashiroma"><img src="https://nekos.best/api/v2/waifu/35d3f8fd-4900-4c91-a9b5-4494fa85d760.png" height="240" alt="Arte de 夜白魔メア" title="Arte de 夜白魔メア"/></a>
-<a href="https://www.pixiv.net/en/users/9675329"><img src="https://nekos.best/api/v2/waifu/486b7edc-bf59-4f44-97d5-3d45536c81f4.png" height="240" alt="Arte de たぬま" title="Arte de たぬま"/></a>
+<a href="https://twitter.com/amane_utata/"><img src="https://nekos.best/api/v2/kitsune/9460526e-9c86-46e6-8402-1f82c4d86f54.png" height="240" alt="Arte de 雨音うたた" title="Arte de 雨音うたた"/></a>
+<a href="https://twitter.com/gabiran_"><img src="https://nekos.best/api/v2/kitsune/461f0421-b5e1-4922-bf2e-f0315a795e95.png" height="240" alt="Arte de 我美蘭" title="Arte de 我美蘭"/></a>
+<a href="https://www.pixiv.net/en/users/7770460"><img src="https://nekos.best/api/v2/kitsune/fc02629e-aca0-488a-a885-1e8470a7aa57.png" height="240" alt="Arte de EJAMI" title="Arte de EJAMI"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
