@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **Los mejores kernels se compilan con determinación.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center" alt=""/> **No es un bug, es un arco de desarrollo de personaje.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/32326294"><img src="https://nekos.best/api/v2/neko/06db097f-6fdd-4a1e-b898-e8b5dd490da7.png" height="240" alt="Arte de ゆあの" title="Arte de ゆあの"/></a>
-<a href="https://www.pixiv.net/en/users/8187094"><img src="https://nekos.best/api/v2/neko/7b9f9792-194d-41d7-b7f0-bae50d6eabd4.png" height="240" alt="Arte de 咲崎さきｐ" title="Arte de 咲崎さきｐ"/></a>
-<a href="https://www.pixiv.net/en/users/20451903"><img src="https://nekos.best/api/v2/neko/83260f59-de1c-438f-98ef-95d192aa84f5.png" height="240" alt="Arte de taj!ma" title="Arte de taj!ma"/></a>
+<a href="https://www.pixiv.net/en/users/29336247"><img src="https://nekos.best/api/v2/waifu/c4f46289-cba2-420f-bf0b-c34e0cded8bf.png" height="240" alt="Arte de Turbulence" title="Arte de Turbulence"/></a>
+<a href="https://twitter.com/o8q"><img src="https://nekos.best/api/v2/waifu/6349e05b-3602-4068-8cd5-2404876e3fe3.png" height="240" alt="Arte de o8q" title="Arte de o8q"/></a>
+<a href="https://twitter.com/A_rufu85"><img src="https://nekos.best/api/v2/waifu/9a5cd2bb-39e6-4eb0-930c-5e0dab95ffee.png" height="240" alt="Arte de A-rufu(あるふ)" title="Arte de A-rufu(あるふ)"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
