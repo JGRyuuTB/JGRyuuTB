@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center" alt=""/> **No es un bug, es un arco de desarrollo de personaje.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/> **Senpai, mira mi pull request.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/29336247"><img src="https://nekos.best/api/v2/waifu/c4f46289-cba2-420f-bf0b-c34e0cded8bf.png" height="240" alt="Arte de Turbulence" title="Arte de Turbulence"/></a>
-<a href="https://twitter.com/o8q"><img src="https://nekos.best/api/v2/waifu/6349e05b-3602-4068-8cd5-2404876e3fe3.png" height="240" alt="Arte de o8q" title="Arte de o8q"/></a>
-<a href="https://twitter.com/A_rufu85"><img src="https://nekos.best/api/v2/waifu/9a5cd2bb-39e6-4eb0-930c-5e0dab95ffee.png" height="240" alt="Arte de A-rufu(あるふ)" title="Arte de A-rufu(あるふ)"/></a>
+<a href="https://www.pixiv.net/en/users/23395092"><img src="https://nekos.best/api/v2/neko/366c7d64-1d33-43b6-8f87-228471301bf6.png" height="240" alt="Arte de Nun Nu" title="Arte de Nun Nu"/></a>
+<a href="https://www.pixiv.net/en/users/29694453"><img src="https://nekos.best/api/v2/neko/64ef525f-edf2-4c0f-b44a-9b781a9dee0e.png" height="240" alt="Arte de ツユハ" title="Arte de ツユハ"/></a>
+<a href="https://www.pixiv.net/en/users/19731971"><img src="https://nekos.best/api/v2/neko/3d2925e3-26fe-4a14-8eec-38118a231571.png" height="240" alt="Arte de ぴろ瀬" title="Arte de ぴろ瀬"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
