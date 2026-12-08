@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/> **Senpai, mira mi pull request.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center" alt=""/> **Material You: porque hasta las apps merecen un glow up.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/23395092"><img src="https://nekos.best/api/v2/neko/366c7d64-1d33-43b6-8f87-228471301bf6.png" height="240" alt="Arte de Nun Nu" title="Arte de Nun Nu"/></a>
-<a href="https://www.pixiv.net/en/users/29694453"><img src="https://nekos.best/api/v2/neko/64ef525f-edf2-4c0f-b44a-9b781a9dee0e.png" height="240" alt="Arte de ツユハ" title="Arte de ツユハ"/></a>
-<a href="https://www.pixiv.net/en/users/19731971"><img src="https://nekos.best/api/v2/neko/3d2925e3-26fe-4a14-8eec-38118a231571.png" height="240" alt="Arte de ぴろ瀬" title="Arte de ぴろ瀬"/></a>
+<a href="https://www.pixiv.net/en/users/32843075"><img src="https://nekos.best/api/v2/waifu/49bb1e41-b5e1-4018-b261-97a0125e2db3.png" height="240" alt="Arte de nasii" title="Arte de nasii"/></a>
+<a href="https://twitter.com/fvikc7355"><img src="https://nekos.best/api/v2/waifu/9c64e8b3-f990-4f44-8960-8e58cb2ab780.png" height="240" alt="Arte de 代白(しろ)" title="Arte de 代白(しろ)"/></a>
+<a href="https://twitter.com/sweetxide"><img src="https://nekos.best/api/v2/waifu/1f125739-5118-494f-afa1-c0116a45ccc7.png" height="240" alt="Arte de sweetxide" title="Arte de sweetxide"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
