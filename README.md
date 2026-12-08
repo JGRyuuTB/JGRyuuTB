@@ -33,8 +33,8 @@
 <!--REPOS_START-->
 <a href="https://github.com/JGRyuuTB/Pixel-Gallery"><img src="assets/repo-Pixel-Gallery.svg" width="400" alt="Pixel-Gallery"/></a>
 <a href="https://github.com/JGRyuuTB/aurora-player"><img src="assets/repo-aurora-player.svg" width="400" alt="aurora-player"/></a>
-<a href="https://github.com/JGRyuuTB/ZERO-002-RTX-Kernel"><img src="assets/repo-ZERO-002-RTX-Kernel.svg" width="400" alt="ZERO-002-RTX-Kernel"/></a>
 <a href="https://github.com/JGRyuuTB/ZeroTK"><img src="assets/repo-ZeroTK.svg" width="400" alt="ZeroTK"/></a>
+<a href="https://github.com/JGRyuuTB/Skynet-Stock"><img src="assets/repo-Skynet-Stock.svg" width="400" alt="Skynet-Stock"/></a>
 <!--REPOS_END-->
 
 <br/><br/>
@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center" alt=""/> **Material You: porque hasta las apps merecen un glow up.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Power level: over 9000 commits.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/32843075"><img src="https://nekos.best/api/v2/waifu/49bb1e41-b5e1-4018-b261-97a0125e2db3.png" height="240" alt="Arte de nasii" title="Arte de nasii"/></a>
-<a href="https://twitter.com/fvikc7355"><img src="https://nekos.best/api/v2/waifu/9c64e8b3-f990-4f44-8960-8e58cb2ab780.png" height="240" alt="Arte de 代白(しろ)" title="Arte de 代白(しろ)"/></a>
-<a href="https://twitter.com/sweetxide"><img src="https://nekos.best/api/v2/waifu/1f125739-5118-494f-afa1-c0116a45ccc7.png" height="240" alt="Arte de sweetxide" title="Arte de sweetxide"/></a>
+<a href="https://www.pixiv.net/en/users/46848649"><img src="https://nekos.best/api/v2/neko/12c61ee6-d5ae-4f64-ba57-8b8608ed728b.png" height="240" alt="Arte de あんず" title="Arte de あんず"/></a>
+<a href="https://www.pixiv.net/en/users/41052795"><img src="https://nekos.best/api/v2/neko/1cd6152d-3ccb-4196-b444-ea248b40017e.png" height="240" alt="Arte de はなざわ" title="Arte de はなざわ"/></a>
+<a href="https://www.pixiv.net/en/users/221597"><img src="https://nekos.best/api/v2/neko/3cea3a61-14e3-48d9-967f-beda328f93b2.png" height="240" alt="Arte de はみこ" title="Arte de はみこ"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
