@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center" alt=""/> **Nakama primero, commits después.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="24" align="center" alt=""/> **Dattebayo: Gradle sync terminado.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/24958490"><img src="https://nekos.best/api/v2/neko/20ec1ff5-fb30-450a-b15b-ec705e8a639b.png" height="240" alt="Arte de 汰" title="Arte de 汰"/></a>
-<a href="https://www.pixiv.net/en/users/53862745"><img src="https://nekos.best/api/v2/neko/c433ec05-4cc1-4006-8d64-418e33323531.png" height="240" alt="Arte de ひなた" title="Arte de ひなた"/></a>
-<a href="https://www.pixiv.net/en/users/545486"><img src="https://nekos.best/api/v2/neko/28d33cf7-ad6c-4d9d-8ce8-e9ce56b948c5.png" height="240" alt="Arte de えりん" title="Arte de えりん"/></a>
+<a href="https://www.pixiv.net/en/users/2546657"><img src="https://nekos.best/api/v2/waifu/a87059ed-b773-497d-a8f5-e60cd066561c.png" height="240" alt="Arte de Ohihil" title="Arte de Ohihil"/></a>
+<a href="https://www.pixiv.net/en/users/44247859"><img src="https://nekos.best/api/v2/waifu/ca00247c-6e53-4837-894e-987bb61574e7.png" height="240" alt="Arte de むぎちょ" title="Arte de むぎちょ"/></a>
+<a href="https://www.pixiv.net/en/users/16327248"><img src="https://nekos.best/api/v2/waifu/1799bb1c-6121-466b-a551-d2a22cbbfd7f.png" height="240" alt="Arte de もか" title="Arte de もか"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
