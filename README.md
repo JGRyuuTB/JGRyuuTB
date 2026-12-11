@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="24" align="center" alt=""/> **Dattebayo: Gradle sync terminado.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="24" align="center" alt=""/> **Mi IDE tiene más temas que un opening de shonen.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/2546657"><img src="https://nekos.best/api/v2/waifu/a87059ed-b773-497d-a8f5-e60cd066561c.png" height="240" alt="Arte de Ohihil" title="Arte de Ohihil"/></a>
-<a href="https://www.pixiv.net/en/users/44247859"><img src="https://nekos.best/api/v2/waifu/ca00247c-6e53-4837-894e-987bb61574e7.png" height="240" alt="Arte de むぎちょ" title="Arte de むぎちょ"/></a>
-<a href="https://www.pixiv.net/en/users/16327248"><img src="https://nekos.best/api/v2/waifu/1799bb1c-6121-466b-a551-d2a22cbbfd7f.png" height="240" alt="Arte de もか" title="Arte de もか"/></a>
+<a href="https://www.pixiv.net/en/users/46185544"><img src="https://nekos.best/api/v2/kitsune/120531fa-36f7-4119-ab4d-b58937efa8e3.png" height="240" alt="Arte de KemoKemoe" title="Arte de KemoKemoe"/></a>
+<a href="https://www.pixiv.net/en/users/15354921"><img src="https://nekos.best/api/v2/kitsune/485ae51e-a858-4619-abba-46f80d37edba.png" height="240" alt="Arte de おきつね" title="Arte de おきつね"/></a>
+<a href="https://www.pixiv.net/en/users/44638386"><img src="https://nekos.best/api/v2/kitsune/5292a256-54e9-4193-9dc8-920823e38e3b.png" height="240" alt="Arte de 少女L" title="Arte de 少女L"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
