@@ -31,10 +31,10 @@
 <br/><br/>
 
 <!--REPOS_START-->
+<a href="https://github.com/JGRyuuTB/ZERO-002-RTX-Kernel"><img src="assets/repo-ZERO-002-RTX-Kernel.svg" width="400" alt="ZERO-002-RTX-Kernel"/></a>
 <a href="https://github.com/JGRyuuTB/Pixel-Gallery"><img src="assets/repo-Pixel-Gallery.svg" width="400" alt="Pixel-Gallery"/></a>
 <a href="https://github.com/JGRyuuTB/aurora-player"><img src="assets/repo-aurora-player.svg" width="400" alt="aurora-player"/></a>
 <a href="https://github.com/JGRyuuTB/ZeroTK"><img src="assets/repo-ZeroTK.svg" width="400" alt="ZeroTK"/></a>
-<a href="https://github.com/JGRyuuTB/Skynet-Stock"><img src="assets/repo-Skynet-Stock.svg" width="400" alt="Skynet-Stock"/></a>
 <!--REPOS_END-->
 
 <br/><br/>
@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/> **Hoy toca entrenar: un commit más y subo de nivel.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Nakama primero, commits después.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://twitter.com/z3_cut"><img src="https://nekos.best/api/v2/waifu/5bd48d63-f6d1-481b-8c3f-8e00c8cd5574.png" height="240" alt="Arte de z3_cut" title="Arte de z3_cut"/></a>
-<a href="https://twitter.com/yoka_103xp"><img src="https://nekos.best/api/v2/waifu/5e38d162-5911-47da-907d-4a27be82b534.png" height="240" alt="Arte de yoka" title="Arte de yoka"/></a>
-<a href="https://twitter.com/noqo_noco"><img src="https://nekos.best/api/v2/waifu/1db8ec72-c38c-458f-a08f-db371bdef482.png" height="240" alt="Arte de noqo_noco" title="Arte de noqo_noco"/></a>
+<a href="https://www.pixiv.net/en/users/24540684"><img src="https://nekos.best/api/v2/neko/9c378ab8-7685-4572-9ee0-d47bbac0b713.png" height="240" alt="Arte de 雪見鍋" title="Arte de 雪見鍋"/></a>
+<a href="https://www.pixiv.net/en/users/39807018"><img src="https://nekos.best/api/v2/neko/3c010bd5-a535-4af2-9379-25d05b758925.png" height="240" alt="Arte de 鬼塚ひろむ" title="Arte de 鬼塚ひろむ"/></a>
+<a href="https://twitter.com/_ceemh"><img src="https://nekos.best/api/v2/neko/89ad0c09-112f-4111-9b86-5131b1e6d6ca.png" height="240" alt="Arte de Cem" title="Arte de Cem"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
