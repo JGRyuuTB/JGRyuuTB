@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Reencarné como dev de Android y ahora tengo Compose.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/> **Hoy toca entrenar: un commit más y subo de nivel.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/43460823"><img src="https://nekos.best/api/v2/waifu/e3ea9613-353b-4fda-82db-8a4b4ad7d638.png" height="240" alt="Arte de kase_22" title="Arte de kase_22"/></a>
-<a href="https://twitter.com/alexistwo2"><img src="https://nekos.best/api/v2/waifu/b50bc91f-5413-4269-9ce5-565331c4726d.png" height="240" alt="Arte de Alexis002" title="Arte de Alexis002"/></a>
-<a href="https://twitter.com/nonko900"><img src="https://nekos.best/api/v2/waifu/b038de8c-b864-4027-9191-9ee8b53ca904.png" height="240" alt="Arte de nonko900" title="Arte de nonko900"/></a>
+<a href="https://twitter.com/z3_cut"><img src="https://nekos.best/api/v2/waifu/5bd48d63-f6d1-481b-8c3f-8e00c8cd5574.png" height="240" alt="Arte de z3_cut" title="Arte de z3_cut"/></a>
+<a href="https://twitter.com/yoka_103xp"><img src="https://nekos.best/api/v2/waifu/5e38d162-5911-47da-907d-4a27be82b534.png" height="240" alt="Arte de yoka" title="Arte de yoka"/></a>
+<a href="https://twitter.com/noqo_noco"><img src="https://nekos.best/api/v2/waifu/1db8ec72-c38c-458f-a08f-db371bdef482.png" height="240" alt="Arte de noqo_noco" title="Arte de noqo_noco"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
