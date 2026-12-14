@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Nakama primero, commits después.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/> **Senpai, mira mi pull request.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/24540684"><img src="https://nekos.best/api/v2/neko/9c378ab8-7685-4572-9ee0-d47bbac0b713.png" height="240" alt="Arte de 雪見鍋" title="Arte de 雪見鍋"/></a>
-<a href="https://www.pixiv.net/en/users/39807018"><img src="https://nekos.best/api/v2/neko/3c010bd5-a535-4af2-9379-25d05b758925.png" height="240" alt="Arte de 鬼塚ひろむ" title="Arte de 鬼塚ひろむ"/></a>
-<a href="https://twitter.com/_ceemh"><img src="https://nekos.best/api/v2/neko/89ad0c09-112f-4111-9b86-5131b1e6d6ca.png" height="240" alt="Arte de Cem" title="Arte de Cem"/></a>
+<a href="https://www.pixiv.net/en/users/32753294"><img src="https://nekos.best/api/v2/waifu/367522bc-1fe3-452f-bc8a-7f0a9de54542.png" height="240" alt="Arte de 十神乃" title="Arte de 十神乃"/></a>
+<a href="https://www.pixiv.net/en/users/32843075"><img src="https://nekos.best/api/v2/waifu/b176fcaa-39fb-4e2d-926d-0e7a6f50a777.png" height="240" alt="Arte de nasii" title="Arte de nasii"/></a>
+<a href="https://twitter.com/ara1e"><img src="https://nekos.best/api/v2/waifu/bacdeae3-4b39-4997-871d-3f108f449f36.png" height="240" alt="Arte de ara1e" title="Arte de ara1e"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
