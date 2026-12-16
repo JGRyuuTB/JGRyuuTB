@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/> **Hoy toca entrenar: un commit más y subo de nivel.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center" alt=""/> **El código limpio es el verdadero final feliz.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/28368885"><img src="https://nekos.best/api/v2/kitsune/7095246c-6a16-4fc7-aaf8-52c436600974.png" height="240" alt="Arte de あまのくさつ" title="Arte de あまのくさつ"/></a>
-<a href="https://www.pixiv.net/en/users/15354921"><img src="https://nekos.best/api/v2/kitsune/485ae51e-a858-4619-abba-46f80d37edba.png" height="240" alt="Arte de おきつね" title="Arte de おきつね"/></a>
-<a href="https://www.pixiv.net/en/users/19095613"><img src="https://nekos.best/api/v2/kitsune/ef50c117-7772-48c7-b03c-c9f42718a339.png" height="240" alt="Arte de 蒼ウサギ" title="Arte de 蒼ウサギ"/></a>
+<a href="https://www.pixiv.net/en/users/3566345"><img src="https://nekos.best/api/v2/kitsune/9d39ccd8-b239-4b5a-854c-ff06af2ae29c.png" height="240" alt="Arte de 遊空戯 ロキ" title="Arte de 遊空戯 ロキ"/></a>
+<a href="https://www.pixiv.net/en/users/46624621"><img src="https://nekos.best/api/v2/kitsune/2f15b131-484d-41fa-9fc7-edcbf869193d.png" height="240" alt="Arte de 咲凛玖" title="Arte de 咲凛玖"/></a>
+<a href="https://www.pixiv.net/en/users/16386606"><img src="https://nekos.best/api/v2/kitsune/44e3a113-aae6-48e4-a873-cbbe96210d39.png" height="240" alt="Arte de Mouma" title="Arte de Mouma"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
