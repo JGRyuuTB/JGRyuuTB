@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="24" align="center" alt=""/> **Senpai, mira mi pull request.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **Los mejores kernels se compilan con determinación.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/3566345"><img src="https://nekos.best/api/v2/kitsune/9d39ccd8-b239-4b5a-854c-ff06af2ae29c.png" height="240" alt="Arte de 遊空戯 ロキ" title="Arte de 遊空戯 ロキ"/></a>
-<a href="https://www.pixiv.net/en/users/46624621"><img src="https://nekos.best/api/v2/kitsune/2f15b131-484d-41fa-9fc7-edcbf869193d.png" height="240" alt="Arte de 咲凛玖" title="Arte de 咲凛玖"/></a>
-<a href="https://www.pixiv.net/en/users/16386606"><img src="https://nekos.best/api/v2/kitsune/44e3a113-aae6-48e4-a873-cbbe96210d39.png" height="240" alt="Arte de Mouma" title="Arte de Mouma"/></a>
+<a href="https://www.pixiv.net/en/users/92044497"><img src="https://nekos.best/api/v2/neko/f7ff5eea-45b1-4b92-b8a0-77f643d62ac7.png" height="240" alt="Arte de とがりつな" title="Arte de とがりつな"/></a>
+<a href="https://www.pixiv.net/en/users/108416226"><img src="https://nekos.best/api/v2/neko/3d4a72bc-4f49-4f0d-b4c8-235487c9c7c0.png" height="240" alt="Arte de 奈月四季" title="Arte de 奈月四季"/></a>
+<a href="https://twitter.com/TELUscarlet"><img src="https://nekos.best/api/v2/neko/dc66d8fa-9635-46ac-bea7-6b1c9db8c0d6.png" height="240" alt="Arte de TELU" title="Arte de TELU"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
