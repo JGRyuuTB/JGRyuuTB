@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **Los mejores kernels se compilan con determinación.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Mi IDE tiene más temas que un opening de shonen.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/92044497"><img src="https://nekos.best/api/v2/neko/f7ff5eea-45b1-4b92-b8a0-77f643d62ac7.png" height="240" alt="Arte de とがりつな" title="Arte de とがりつな"/></a>
-<a href="https://www.pixiv.net/en/users/108416226"><img src="https://nekos.best/api/v2/neko/3d4a72bc-4f49-4f0d-b4c8-235487c9c7c0.png" height="240" alt="Arte de 奈月四季" title="Arte de 奈月四季"/></a>
-<a href="https://twitter.com/TELUscarlet"><img src="https://nekos.best/api/v2/neko/dc66d8fa-9635-46ac-bea7-6b1c9db8c0d6.png" height="240" alt="Arte de TELU" title="Arte de TELU"/></a>
+<a href="https://www.pixiv.net/en/users/44898022"><img src="https://nekos.best/api/v2/waifu/bc93a721-25a0-4bdb-b2a4-d5bf56ff59ac.png" height="240" alt="Arte de おゆわり" title="Arte de おゆわり"/></a>
+<a href="https://www.pixiv.net/en/users/43994810"><img src="https://nekos.best/api/v2/waifu/1bc13b48-a85e-495b-aab9-bbf4d279b709.png" height="240" alt="Arte de Kei1 / keiichi" title="Arte de Kei1 / keiichi"/></a>
+<a href="https://twitter.com/visitofsiki"><img src="https://nekos.best/api/v2/waifu/32ac992a-543c-404d-a8fe-62d9fd786887.png" height="240" alt="Arte de visitofsiki" title="Arte de visitofsiki"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
