@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Mi IDE tiene más temas que un opening de shonen.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **Hoy toca entrenar: un commit más y subo de nivel.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/44898022"><img src="https://nekos.best/api/v2/waifu/bc93a721-25a0-4bdb-b2a4-d5bf56ff59ac.png" height="240" alt="Arte de おゆわり" title="Arte de おゆわり"/></a>
-<a href="https://www.pixiv.net/en/users/43994810"><img src="https://nekos.best/api/v2/waifu/1bc13b48-a85e-495b-aab9-bbf4d279b709.png" height="240" alt="Arte de Kei1 / keiichi" title="Arte de Kei1 / keiichi"/></a>
-<a href="https://twitter.com/visitofsiki"><img src="https://nekos.best/api/v2/waifu/32ac992a-543c-404d-a8fe-62d9fd786887.png" height="240" alt="Arte de visitofsiki" title="Arte de visitofsiki"/></a>
+<a href="https://www.pixiv.net/en/users/19095613"><img src="https://nekos.best/api/v2/kitsune/9a7b1378-ab9e-4bed-a97b-f4085891a950.png" height="240" alt="Arte de 蒼ウサギ" title="Arte de 蒼ウサギ"/></a>
+<a href="https://www.pixiv.net/en/users/4422621"><img src="https://nekos.best/api/v2/kitsune/80d7889c-1147-41c9-810e-26d38957fc5d.png" height="240" alt="Arte de 夢苺Alice" title="Arte de 夢苺Alice"/></a>
+<a href="https://twitter.com/hana_kuro3"><img src="https://nekos.best/api/v2/kitsune/95695232-27ec-464e-b0ba-4a48542c5da6.png" height="240" alt="Arte de hana_kuro3" title="Arte de hana_kuro3"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
