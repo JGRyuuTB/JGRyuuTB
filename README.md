@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/> **Mi IDE tiene más temas que un opening de shonen.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center" alt=""/> **Nakama primero, commits después.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/33397446"><img src="https://nekos.best/api/v2/neko/1b86063e-5850-4fbe-8c00-084f5566cc17.png" height="240" alt="Arte de THOMAS" title="Arte de THOMAS"/></a>
-<a href="https://twitter.com/tnkmmstn"><img src="https://nekos.best/api/v2/neko/2a481bd0-373a-46bc-a123-015deb9920b8.png" height="240" alt="Arte de 古茉こまり" title="Arte de 古茉こまり"/></a>
-<a href="https://twitter.com/ruarua0819"><img src="https://nekos.best/api/v2/neko/59758c02-ac82-41b5-9bbf-e1f727a25d6b.png" height="240" alt="Arte de るあ" title="Arte de るあ"/></a>
+<a href="https://www.pixiv.net/en/users/3386610"><img src="https://nekos.best/api/v2/waifu/955f6299-aaac-4489-8695-6a4808210b53.png" height="240" alt="Arte de かがちさく" title="Arte de かがちさく"/></a>
+<a href="https://www.pixiv.net/en/users/32323646"><img src="https://nekos.best/api/v2/waifu/8c9d9086-eee3-4476-8c06-b91e64495f01.png" height="240" alt="Arte de 有木えいり" title="Arte de 有木えいり"/></a>
+<a href="https://twitter.com/hizaka12"><img src="https://nekos.best/api/v2/waifu/8dde44f9-73aa-48c9-b578-db410e2c895e.png" height="240" alt="Arte de ひざか" title="Arte de ひざか"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
