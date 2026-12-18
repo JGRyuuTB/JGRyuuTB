@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/> **Dattebayo: Gradle sync terminado.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/> **Power level: over 9000 commits.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/7159590"><img src="https://nekos.best/api/v2/neko/9f574a35-0b1a-4276-ab26-a543da2ae221.png" height="240" alt="Arte de うて" title="Arte de うて"/></a>
-<a href="https://www.pixiv.net/en/users/86164914"><img src="https://nekos.best/api/v2/neko/a86354ee-dd36-47f2-9805-d18a0d6861eb.png" height="240" alt="Arte de 芯桜 雪姫乃" title="Arte de 芯桜 雪姫乃"/></a>
-<a href="https://twitter.com/kihane_oekaki"><img src="https://nekos.best/api/v2/neko/74a88d01-9c2b-4fe9-bf17-3c013129b5e1.png" height="240" alt="Arte de kihane" title="Arte de kihane"/></a>
+<a href="https://www.pixiv.net/en/users/33015468"><img src="https://nekos.best/api/v2/kitsune/38651292-7985-43ba-aad5-c90dc42cd912.png" height="240" alt="Arte de しのすと" title="Arte de しのすと"/></a>
+<a href="https://www.pixiv.net/en/users/20614558"><img src="https://nekos.best/api/v2/kitsune/b4228491-013f-4ac6-82a6-d859df0e50a6.png" height="240" alt="Arte de くろひかげ" title="Arte de くろひかげ"/></a>
+<a href="https://www.pixiv.net/en/users/3079252"><img src="https://nekos.best/api/v2/kitsune/aa9ed6e5-4e45-47b5-b50c-c675e176bc02.png" height="240" alt="Arte de 林けゐ" title="Arte de 林けゐ"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
