@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Power level: over 9000 commits.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Mi IDE tiene más temas que un opening de shonen.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/8901698"><img src="https://nekos.best/api/v2/waifu/249077a4-2d5e-4a3b-bdfb-c06093248115.png" height="240" alt="Arte de リリ" title="Arte de リリ"/></a>
-<a href="https://twitter.com/amanume_"><img src="https://nekos.best/api/v2/waifu/f17395a5-4bed-4f83-8c48-5af8c59d2707.png" height="240" alt="Arte de あまぬめ" title="Arte de あまぬめ"/></a>
-<a href="https://www.pixiv.net/en/users/30167962"><img src="https://nekos.best/api/v2/waifu/b836bcd4-463d-4187-9cbf-062b59fa6117.png" height="240" alt="Arte de LISU" title="Arte de LISU"/></a>
+<a href="https://twitter.com/Empi_Leo/"><img src="https://nekos.best/api/v2/kitsune/b174dff6-cfb0-46c9-9acf-5acc594613d4.png" height="240" alt="Arte de エンピレオ" title="Arte de エンピレオ"/></a>
+<a href="https://www.pixiv.net/en/users/312852"><img src="https://nekos.best/api/v2/kitsune/b918d375-d139-4052-98ba-6316146351b7.png" height="240" alt="Arte de 七瀬尚" title="Arte de 七瀬尚"/></a>
+<a href="https://www.pixiv.net/en/users/49400278"><img src="https://nekos.best/api/v2/kitsune/5dee69e3-d712-4b63-906d-3d78ff3f13f5.png" height="240" alt="Arte de Nongxy" title="Arte de Nongxy"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
