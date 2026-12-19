@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **Senpai, mira mi pull request.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/> **Senpai, mira mi pull request.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/34188767"><img src="https://nekos.best/api/v2/kitsune/9e477a65-f14a-49c7-b971-da8a33909b7a.png" height="240" alt="Arte de みず" title="Arte de みず"/></a>
-<a href="https://twitter.com/amane_utata/"><img src="https://nekos.best/api/v2/kitsune/9460526e-9c86-46e6-8402-1f82c4d86f54.png" height="240" alt="Arte de 雨音うたた" title="Arte de 雨音うたた"/></a>
-<a href="https://www.pixiv.net/en/users/390398"><img src="https://nekos.best/api/v2/kitsune/3e06b8a6-098f-448f-9494-3ce2f8ea27bb.png" height="240" alt="Arte de 枕茶" title="Arte de 枕茶"/></a>
+<a href="https://www.pixiv.net/en/users/43065473"><img src="https://nekos.best/api/v2/neko/91e561cc-6956-4f8b-b009-03b6a90bf3c9.png" height="240" alt="Arte de おねむい。" title="Arte de おねむい。"/></a>
+<a href="https://www.pixiv.net/en/users/27549177"><img src="https://nekos.best/api/v2/neko/f7c357d2-1dc0-446c-9c69-51bcc4c93335.png" height="240" alt="Arte de 我就是你的派大星" title="Arte de 我就是你的派大星"/></a>
+<a href="https://www.pixiv.net/en/users/31669839"><img src="https://nekos.best/api/v2/neko/9b93d0d7-2d30-4f20-86ba-ddc887928d6c.png" height="240" alt="Arte de もる" title="Arte de もる"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
