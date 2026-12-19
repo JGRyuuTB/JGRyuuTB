@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/> **Senpai, mira mi pull request.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center" alt=""/> **Reencarné como dev de Android y ahora tengo Compose.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/43065473"><img src="https://nekos.best/api/v2/neko/91e561cc-6956-4f8b-b009-03b6a90bf3c9.png" height="240" alt="Arte de おねむい。" title="Arte de おねむい。"/></a>
-<a href="https://www.pixiv.net/en/users/27549177"><img src="https://nekos.best/api/v2/neko/f7c357d2-1dc0-446c-9c69-51bcc4c93335.png" height="240" alt="Arte de 我就是你的派大星" title="Arte de 我就是你的派大星"/></a>
-<a href="https://www.pixiv.net/en/users/31669839"><img src="https://nekos.best/api/v2/neko/9b93d0d7-2d30-4f20-86ba-ddc887928d6c.png" height="240" alt="Arte de もる" title="Arte de もる"/></a>
+<a href="https://www.pixiv.net/en/users/75215347"><img src="https://nekos.best/api/v2/waifu/cb59d87f-1c64-4418-8a4b-39cd34a308e4.png" height="240" alt="Arte de 灰峰" title="Arte de 灰峰"/></a>
+<a href="https://www.pixiv.net/en/users/60444940"><img src="https://nekos.best/api/v2/waifu/f27e2117-edc9-445c-9fdd-f59f02595751.png" height="240" alt="Arte de 鷹なゆ" title="Arte de 鷹なゆ"/></a>
+<a href="https://twitter.com/minami_summer_"><img src="https://nekos.best/api/v2/waifu/5fd3f6dc-eace-4983-9fbf-d05edd9a4166.png" height="240" alt="Arte de minami_summer_" title="Arte de minami_summer_"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
