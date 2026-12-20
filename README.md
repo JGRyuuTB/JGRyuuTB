@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Debuggear de madrugada: arco de entrenamiento activado.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/> **Los mejores kernels se compilan con determinación.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/3810321"><img src="https://nekos.best/api/v2/waifu/4719feb7-9841-41b6-8773-3ec0e78ac202.png" height="240" alt="Arte de 咲乃" title="Arte de 咲乃"/></a>
-<a href="https://twitter.com/Kurage_cc"><img src="https://nekos.best/api/v2/waifu/57ba640b-e937-4742-bb0f-6ffb1feb722e.png" height="240" alt="Arte de Kurage_cc" title="Arte de Kurage_cc"/></a>
-<a href="https://twitter.com/Yumeichi_shinoa"><img src="https://nekos.best/api/v2/waifu/26e77a31-1841-4e5b-aebe-135aec03311f.png" height="240" alt="Arte de 夢苺しのあ" title="Arte de 夢苺しのあ"/></a>
+<a href="https://twitter.com/TorinoAqua"><img src="https://nekos.best/api/v2/waifu/28cafa23-479a-44b2-9ffa-2ca36cadae22.png" height="240" alt="Arte de TorinoAqua" title="Arte de TorinoAqua"/></a>
+<a href="https://twitter.com/kimisoradame"><img src="https://nekos.best/api/v2/waifu/abb2eb92-0a66-4b1a-bc99-290edf13bc0c.png" height="240" alt="Arte de kimisoradame" title="Arte de kimisoradame"/></a>
+<a href="https://twitter.com/sksk_sakuno"><img src="https://nekos.best/api/v2/waifu/f68dae05-5c21-4496-9506-614e54ff5982.png" height="240" alt="Arte de sksk_sakuno" title="Arte de sksk_sakuno"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
