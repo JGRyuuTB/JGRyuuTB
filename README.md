@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **El poder de la amistad también compila a la primera.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center" alt=""/> **Dattebayo: Gradle sync terminado.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/7995098"><img src="https://nekos.best/api/v2/kitsune/51b04f15-305b-4b47-ba6f-44e47d406c48.png" height="240" alt="Arte de 与永" title="Arte de 与永"/></a>
-<a href="https://www.pixiv.net/en/users/182552"><img src="https://nekos.best/api/v2/kitsune/c2123734-9e4d-4a6c-8f97-e4eb805d3310.png" height="240" alt="Arte de Б" title="Arte de Б"/></a>
-<a href="https://twitter.com/omate132650"><img src="https://nekos.best/api/v2/kitsune/fe38ebd1-1ba2-4b33-8b2a-f7f4472cf843.png" height="240" alt="Arte de omate132650" title="Arte de omate132650"/></a>
+<a href="https://www.pixiv.net/en/users/2246934"><img src="https://nekos.best/api/v2/kitsune/dc0dd932-ef3a-4966-be08-0fc946ee7133.png" height="240" alt="Arte de するめツナ" title="Arte de するめツナ"/></a>
+<a href="https://www.pixiv.net/en/users/32692261"><img src="https://nekos.best/api/v2/kitsune/62efa6e2-a11c-40d3-80ca-df1cde0f264f.png" height="240" alt="Arte de 故事" title="Arte de 故事"/></a>
+<a href="https://www.pixiv.net/en/users/232066"><img src="https://nekos.best/api/v2/kitsune/13ae218a-0144-411d-8b36-b5c721a18343.png" height="240" alt="Arte de 希望つばめ" title="Arte de 希望つばめ"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
