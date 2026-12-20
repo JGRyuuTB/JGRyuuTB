@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center" alt=""/> **Dattebayo: Gradle sync terminado.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Debuggear de madrugada: arco de entrenamiento activado.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/2246934"><img src="https://nekos.best/api/v2/kitsune/dc0dd932-ef3a-4966-be08-0fc946ee7133.png" height="240" alt="Arte de するめツナ" title="Arte de するめツナ"/></a>
-<a href="https://www.pixiv.net/en/users/32692261"><img src="https://nekos.best/api/v2/kitsune/62efa6e2-a11c-40d3-80ca-df1cde0f264f.png" height="240" alt="Arte de 故事" title="Arte de 故事"/></a>
-<a href="https://www.pixiv.net/en/users/232066"><img src="https://nekos.best/api/v2/kitsune/13ae218a-0144-411d-8b36-b5c721a18343.png" height="240" alt="Arte de 希望つばめ" title="Arte de 希望つばめ"/></a>
+<a href="https://www.pixiv.net/en/users/3810321"><img src="https://nekos.best/api/v2/waifu/4719feb7-9841-41b6-8773-3ec0e78ac202.png" height="240" alt="Arte de 咲乃" title="Arte de 咲乃"/></a>
+<a href="https://twitter.com/Kurage_cc"><img src="https://nekos.best/api/v2/waifu/57ba640b-e937-4742-bb0f-6ffb1feb722e.png" height="240" alt="Arte de Kurage_cc" title="Arte de Kurage_cc"/></a>
+<a href="https://twitter.com/Yumeichi_shinoa"><img src="https://nekos.best/api/v2/waifu/26e77a31-1841-4e5b-aebe-135aec03311f.png" height="240" alt="Arte de 夢苺しのあ" title="Arte de 夢苺しのあ"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
