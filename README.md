@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Mi IDE tiene más temas que un opening de shonen.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **El poder de la amistad también compila a la primera.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://twitter.com/Empi_Leo/"><img src="https://nekos.best/api/v2/kitsune/b174dff6-cfb0-46c9-9acf-5acc594613d4.png" height="240" alt="Arte de エンピレオ" title="Arte de エンピレオ"/></a>
-<a href="https://www.pixiv.net/en/users/312852"><img src="https://nekos.best/api/v2/kitsune/b918d375-d139-4052-98ba-6316146351b7.png" height="240" alt="Arte de 七瀬尚" title="Arte de 七瀬尚"/></a>
-<a href="https://www.pixiv.net/en/users/49400278"><img src="https://nekos.best/api/v2/kitsune/5dee69e3-d712-4b63-906d-3d78ff3f13f5.png" height="240" alt="Arte de Nongxy" title="Arte de Nongxy"/></a>
+<a href="https://www.pixiv.net/en/users/7995098"><img src="https://nekos.best/api/v2/kitsune/51b04f15-305b-4b47-ba6f-44e47d406c48.png" height="240" alt="Arte de 与永" title="Arte de 与永"/></a>
+<a href="https://www.pixiv.net/en/users/182552"><img src="https://nekos.best/api/v2/kitsune/c2123734-9e4d-4a6c-8f97-e4eb805d3310.png" height="240" alt="Arte de Б" title="Arte de Б"/></a>
+<a href="https://twitter.com/omate132650"><img src="https://nekos.best/api/v2/kitsune/fe38ebd1-1ba2-4b33-8b2a-f7f4472cf843.png" height="240" alt="Arte de omate132650" title="Arte de omate132650"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
