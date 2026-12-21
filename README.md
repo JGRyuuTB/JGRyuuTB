@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/> **Plot twist: el bug estaba en el kernel.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **Debuggear de madrugada: arco de entrenamiento activado.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/10476516"><img src="https://nekos.best/api/v2/kitsune/a5f4465c-a400-413c-a69e-9cf07f1f5217.png" height="240" alt="Arte de 翠月 琉" title="Arte de 翠月 琉"/></a>
-<a href="https://www.pixiv.net/en/users/29280440"><img src="https://nekos.best/api/v2/kitsune/bf1a3494-65b1-4ca0-a55c-5c23d0ee500d.png" height="240" alt="Arte de 狐宮しろね" title="Arte de 狐宮しろね"/></a>
-<a href="https://www.pixiv.net/en/users/12055017"><img src="https://nekos.best/api/v2/kitsune/7da618fe-d88d-4cc1-9528-9efafd425b9c.png" height="240" alt="Arte de りまも" title="Arte de りまも"/></a>
+<a href="https://www.pixiv.net/en/users/7415355"><img src="https://nekos.best/api/v2/waifu/08306b9e-6927-4558-bda1-88dffdaa31b0.png" height="240" alt="Arte de pul" title="Arte de pul"/></a>
+<a href="https://www.pixiv.net/en/users/1480420"><img src="https://nekos.best/api/v2/waifu/fa42c174-8dfd-443b-b000-08f16bc81251.png" height="240" alt="Arte de Ririko" title="Arte de Ririko"/></a>
+<a href="https://www.pixiv.net/en/users/26040235"><img src="https://nekos.best/api/v2/waifu/cd19a19a-27e4-4232-9ad7-ab067c42e6a6.png" height="240" alt="Arte de Noyu" title="Arte de Noyu"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
