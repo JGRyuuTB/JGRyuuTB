@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/> **Los mejores kernels se compilan con determinación.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Plot twist: el bug estaba en el kernel.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://twitter.com/TorinoAqua"><img src="https://nekos.best/api/v2/waifu/28cafa23-479a-44b2-9ffa-2ca36cadae22.png" height="240" alt="Arte de TorinoAqua" title="Arte de TorinoAqua"/></a>
-<a href="https://twitter.com/kimisoradame"><img src="https://nekos.best/api/v2/waifu/abb2eb92-0a66-4b1a-bc99-290edf13bc0c.png" height="240" alt="Arte de kimisoradame" title="Arte de kimisoradame"/></a>
-<a href="https://twitter.com/sksk_sakuno"><img src="https://nekos.best/api/v2/waifu/f68dae05-5c21-4496-9506-614e54ff5982.png" height="240" alt="Arte de sksk_sakuno" title="Arte de sksk_sakuno"/></a>
+<a href="https://skeb.jp/@xdarjeelingxtea"><img src="https://nekos.best/api/v2/neko/f6b745ae-6705-40fd-aed2-fce7c9e6d79d.png" height="240" alt="Arte de Darjeeling" title="Arte de Darjeeling"/></a>
+<a href="https://www.pixiv.net/en/users/38444677"><img src="https://nekos.best/api/v2/neko/e3bb71ee-2ba9-4e11-8af0-17844f20ac7d.png" height="240" alt="Arte de MyungYi" title="Arte de MyungYi"/></a>
+<a href="https://twitter.com/adelie_cat"><img src="https://nekos.best/api/v2/neko/01566889-ab90-4805-a6a5-041b6f68714f.png" height="240" alt="Arte de Nyam" title="Arte de Nyam"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
