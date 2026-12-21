@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Plot twist: el bug estaba en el kernel.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/> **Plot twist: el bug estaba en el kernel.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://skeb.jp/@xdarjeelingxtea"><img src="https://nekos.best/api/v2/neko/f6b745ae-6705-40fd-aed2-fce7c9e6d79d.png" height="240" alt="Arte de Darjeeling" title="Arte de Darjeeling"/></a>
-<a href="https://www.pixiv.net/en/users/38444677"><img src="https://nekos.best/api/v2/neko/e3bb71ee-2ba9-4e11-8af0-17844f20ac7d.png" height="240" alt="Arte de MyungYi" title="Arte de MyungYi"/></a>
-<a href="https://twitter.com/adelie_cat"><img src="https://nekos.best/api/v2/neko/01566889-ab90-4805-a6a5-041b6f68714f.png" height="240" alt="Arte de Nyam" title="Arte de Nyam"/></a>
+<a href="https://www.pixiv.net/en/users/10476516"><img src="https://nekos.best/api/v2/kitsune/a5f4465c-a400-413c-a69e-9cf07f1f5217.png" height="240" alt="Arte de 翠月 琉" title="Arte de 翠月 琉"/></a>
+<a href="https://www.pixiv.net/en/users/29280440"><img src="https://nekos.best/api/v2/kitsune/bf1a3494-65b1-4ca0-a55c-5c23d0ee500d.png" height="240" alt="Arte de 狐宮しろね" title="Arte de 狐宮しろね"/></a>
+<a href="https://www.pixiv.net/en/users/12055017"><img src="https://nekos.best/api/v2/kitsune/7da618fe-d88d-4cc1-9528-9efafd425b9c.png" height="240" alt="Arte de りまも" title="Arte de りまも"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
