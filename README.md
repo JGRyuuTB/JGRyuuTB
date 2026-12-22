@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="24" align="center" alt=""/> **Cada línea de código es un paso hacia el siguiente arco.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **Material You: porque hasta las apps merecen un glow up.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/10476516"><img src="https://nekos.best/api/v2/kitsune/a5f4465c-a400-413c-a69e-9cf07f1f5217.png" height="240" alt="Arte de 翠月 琉" title="Arte de 翠月 琉"/></a>
-<a href="https://www.pixiv.net/en/users/19095613"><img src="https://nekos.best/api/v2/kitsune/6a48fe63-11f3-45b6-965f-3a8cf950d0ae.png" height="240" alt="Arte de 蒼ウサギ" title="Arte de 蒼ウサギ"/></a>
-<a href="https://www.pixiv.net/en/users/970058"><img src="https://nekos.best/api/v2/kitsune/8fa7b8a6-5353-4980-bd1e-40b3ff118971.png" height="240" alt="Arte de 七臣ナオミ" title="Arte de 七臣ナオミ"/></a>
+<a href="https://twitter.com/Shot_z_"><img src="https://nekos.best/api/v2/waifu/04370785-cf11-4173-87a3-d0f31e8509c5.png" height="240" alt="Arte de シャッ" title="Arte de シャッ"/></a>
+<a href="https://twitter.com/zxcsque"><img src="https://nekos.best/api/v2/waifu/f27a63fe-71b6-4c4f-a6be-ac08f11db8e3.png" height="240" alt="Arte de zxcsque" title="Arte de zxcsque"/></a>
+<a href="https://www.pixiv.net/en/users/98793873"><img src="https://nekos.best/api/v2/waifu/d2bc4625-af77-4ccc-95b4-52e0de38bce0.png" height="240" alt="Arte de 七瀬なゆむ" title="Arte de 七瀬なゆむ"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
