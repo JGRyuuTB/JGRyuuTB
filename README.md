@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **Debuggear de madrugada: arco de entrenamiento activado.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Hoy toca entrenar: un commit más y subo de nivel.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/7415355"><img src="https://nekos.best/api/v2/waifu/08306b9e-6927-4558-bda1-88dffdaa31b0.png" height="240" alt="Arte de pul" title="Arte de pul"/></a>
-<a href="https://www.pixiv.net/en/users/1480420"><img src="https://nekos.best/api/v2/waifu/fa42c174-8dfd-443b-b000-08f16bc81251.png" height="240" alt="Arte de Ririko" title="Arte de Ririko"/></a>
-<a href="https://www.pixiv.net/en/users/26040235"><img src="https://nekos.best/api/v2/waifu/cd19a19a-27e4-4232-9ad7-ab067c42e6a6.png" height="240" alt="Arte de Noyu" title="Arte de Noyu"/></a>
+<a href="https://www.pixiv.net/en/users/33291197"><img src="https://nekos.best/api/v2/kitsune/4997a32d-62da-433d-a8fc-c7c2a560ecc7.png" height="240" alt="Arte de しそは" title="Arte de しそは"/></a>
+<a href="https://twitter.com//"><img src="https://nekos.best/api/v2/kitsune/336f28bf-b055-4f6a-92d7-6a0928f0a687.png" height="240" alt="Arte de poppin_phl95" title="Arte de poppin_phl95"/></a>
+<a href="https://www.pixiv.net/en/users/57317128"><img src="https://nekos.best/api/v2/kitsune/4ec1a1ba-204d-4ac3-b8c0-e9458a8fafa8.png" height="240" alt="Arte de いろは" title="Arte de いろは"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
