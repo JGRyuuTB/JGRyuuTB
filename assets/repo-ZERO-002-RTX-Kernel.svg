@@ -10,6 +10,6 @@
 <path transform="translate(61 96) scale(.8)" d="M8 .6l2.3 4.9 5.3.7-3.9 3.7 1 5.3L8 12.6 3.3 15.2l1-5.3L.4 6.2l5.3-.7z" fill="#a08c89"/>
 <text x="79" y="108" font-size="12" font-weight="400" fill="#a08c89" text-anchor="start">0</text>
 <circle cx="105" cy="98" r="2.5" fill="none" stroke="#a08c89"/><circle cx="113" cy="98" r="2.5" fill="none" stroke="#a08c89"/><circle cx="109" cy="106" r="2.5" fill="none" stroke="#a08c89"/><path d="M105 100.5 v2 q0 2 4 2 q4 0 4 -2 v-2 M109 103.5 v2" fill="none" stroke="#a08c89"/>
-<text x="122" y="108" font-size="12" font-weight="400" fill="#a08c89" text-anchor="start">0</text>
+<text x="122" y="108" font-size="12" font-weight="400" fill="#a08c89" text-anchor="start">1</text>
 </g>
 </svg>
