@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center" alt=""/> **Nakama primero, commits después.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **El código limpio es el verdadero final feliz.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/38808847"><img src="https://nekos.best/api/v2/neko/a136c4be-e1f9-46d6-ac16-73e26d6994bb.png" height="240" alt="Arte de Elliot" title="Arte de Elliot"/></a>
-<a href="https://www.pixiv.net/en/users/64601982"><img src="https://nekos.best/api/v2/neko/13662718-a877-46bf-a32a-19a8a365ec5e.png" height="240" alt="Arte de 夜月もふ" title="Arte de 夜月もふ"/></a>
-<a href="https://www.pixiv.net/en/users/22929982"><img src="https://nekos.best/api/v2/neko/bb58f73d-46ea-4b95-84dc-57a3167204ca.png" height="240" alt="Arte de Lumyraine" title="Arte de Lumyraine"/></a>
+<a href="https://www.pixiv.net/en/users/14385275"><img src="https://nekos.best/api/v2/waifu/7a3d8cc3-b75b-48d4-bde0-49193e7fb4f7.png" height="240" alt="Arte de BNARI" title="Arte de BNARI"/></a>
+<a href="https://twitter.com/nekonade_voice"><img src="https://nekos.best/api/v2/waifu/1a5191ef-fa5d-4137-9fff-6e20fc9fc853.png" height="240" alt="Arte de nekonade_voice" title="Arte de nekonade_voice"/></a>
+<a href="https://twitter.com/sksk_sakuno"><img src="https://nekos.best/api/v2/waifu/a125ad41-f744-4358-bf16-7aa2e365819e.png" height="240" alt="Arte de sksk_sakuno" title="Arte de sksk_sakuno"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
