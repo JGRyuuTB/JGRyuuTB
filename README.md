@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **Material You: porque hasta las apps merecen un glow up.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="24" align="center" alt=""/> **Si el build falla, es solo el episodio de relleno.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://twitter.com/Shot_z_"><img src="https://nekos.best/api/v2/waifu/04370785-cf11-4173-87a3-d0f31e8509c5.png" height="240" alt="Arte de シャッ" title="Arte de シャッ"/></a>
-<a href="https://twitter.com/zxcsque"><img src="https://nekos.best/api/v2/waifu/f27a63fe-71b6-4c4f-a6be-ac08f11db8e3.png" height="240" alt="Arte de zxcsque" title="Arte de zxcsque"/></a>
-<a href="https://www.pixiv.net/en/users/98793873"><img src="https://nekos.best/api/v2/waifu/d2bc4625-af77-4ccc-95b4-52e0de38bce0.png" height="240" alt="Arte de 七瀬なゆむ" title="Arte de 七瀬なゆむ"/></a>
+<a href="https://www.pixiv.net/en/users/38808847"><img src="https://nekos.best/api/v2/neko/a136c4be-e1f9-46d6-ac16-73e26d6994bb.png" height="240" alt="Arte de Elliot" title="Arte de Elliot"/></a>
+<a href="https://www.pixiv.net/en/users/64601982"><img src="https://nekos.best/api/v2/neko/13662718-a877-46bf-a32a-19a8a365ec5e.png" height="240" alt="Arte de 夜月もふ" title="Arte de 夜月もふ"/></a>
+<a href="https://www.pixiv.net/en/users/22929982"><img src="https://nekos.best/api/v2/neko/bb58f73d-46ea-4b95-84dc-57a3167204ca.png" height="240" alt="Arte de Lumyraine" title="Arte de Lumyraine"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
