@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **El código limpio es el verdadero final feliz.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **No es un bug, es un arco de desarrollo de personaje.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/14385275"><img src="https://nekos.best/api/v2/waifu/7a3d8cc3-b75b-48d4-bde0-49193e7fb4f7.png" height="240" alt="Arte de BNARI" title="Arte de BNARI"/></a>
-<a href="https://twitter.com/nekonade_voice"><img src="https://nekos.best/api/v2/waifu/1a5191ef-fa5d-4137-9fff-6e20fc9fc853.png" height="240" alt="Arte de nekonade_voice" title="Arte de nekonade_voice"/></a>
-<a href="https://twitter.com/sksk_sakuno"><img src="https://nekos.best/api/v2/waifu/a125ad41-f744-4358-bf16-7aa2e365819e.png" height="240" alt="Arte de sksk_sakuno" title="Arte de sksk_sakuno"/></a>
+<a href="https://www.pixiv.net/en/users/56415026"><img src="https://nekos.best/api/v2/neko/4dd46ae9-c4af-462d-9afe-ccdbf4b06395.png" height="240" alt="Arte de しろみ" title="Arte de しろみ"/></a>
+<a href="https://www.pixiv.net/en/users/24678441"><img src="https://nekos.best/api/v2/neko/d6c87369-732b-4dda-ad1f-21a66fe10a42.png" height="240" alt="Arte de 陽" title="Arte de 陽"/></a>
+<a href="https://www.pixiv.net/en/users/19524083"><img src="https://nekos.best/api/v2/neko/71ebdaa9-7db8-4c05-bdbc-6351e04e5cc8.png" height="240" alt="Arte de 星野つむぎ" title="Arte de 星野つむぎ"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
