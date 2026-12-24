@@ -31,8 +31,8 @@
 <br/><br/>
 
 <!--REPOS_START-->
-<a href="https://github.com/JGRyuuTB/ZERO-002-RTX-Kernel"><img src="assets/repo-ZERO-002-RTX-Kernel.svg" width="400" alt="ZERO-002-RTX-Kernel"/></a>
 <a href="https://github.com/JGRyuuTB/Pixel-Gallery"><img src="assets/repo-Pixel-Gallery.svg" width="400" alt="Pixel-Gallery"/></a>
+<a href="https://github.com/JGRyuuTB/ZERO-002-RTX-Kernel"><img src="assets/repo-ZERO-002-RTX-Kernel.svg" width="400" alt="ZERO-002-RTX-Kernel"/></a>
 <a href="https://github.com/JGRyuuTB/aurora-player"><img src="assets/repo-aurora-player.svg" width="400" alt="aurora-player"/></a>
 <a href="https://github.com/JGRyuuTB/ZeroTK"><img src="assets/repo-ZeroTK.svg" width="400" alt="ZeroTK"/></a>
 <!--REPOS_END-->
@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/> **Dattebayo: Gradle sync terminado.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/> **Reencarné como dev de Android y ahora tengo Compose.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/5768971"><img src="https://nekos.best/api/v2/neko/07b98ff6-7d49-44d6-abb2-e423790ba493.png" height="240" alt="Arte de jimmy" title="Arte de jimmy"/></a>
-<a href="https://twitter.com/_sisoha"><img src="https://nekos.best/api/v2/neko/db91b98b-9632-4242-baca-a75d26c4ae38.png" height="240" alt="Arte de しそは" title="Arte de しそは"/></a>
-<a href="https://www.pixiv.net/en/users/81333085"><img src="https://nekos.best/api/v2/neko/95e4b0da-8fa9-4d3d-8fdd-a84514b784fa.png" height="240" alt="Arte de みはす" title="Arte de みはす"/></a>
+<a href="https://www.pixiv.net/en/users/42748225"><img src="https://nekos.best/api/v2/waifu/d5a62658-52b0-462a-8c34-1e8c3f209b13.png" height="240" alt="Arte de のっけ" title="Arte de のっけ"/></a>
+<a href="https://www.pixiv.net/en/users/27517"><img src="https://nekos.best/api/v2/waifu/c5835bf3-9a01-4d8d-9528-a18f00f0427b.png" height="240" alt="Arte de 藤ちょこ（藤原）" title="Arte de 藤ちょこ（藤原）"/></a>
+<a href="https://www.pixiv.net/en/users/59654750"><img src="https://nekos.best/api/v2/waifu/6b8a9ef1-a43e-47f0-9023-f11bd096484f.png" height="240" alt="Arte de 杜野わこ" title="Arte de 杜野わこ"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
