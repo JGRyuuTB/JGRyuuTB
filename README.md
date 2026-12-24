@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **No es un bug, es un arco de desarrollo de personaje.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/> **Dattebayo: Gradle sync terminado.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/56415026"><img src="https://nekos.best/api/v2/neko/4dd46ae9-c4af-462d-9afe-ccdbf4b06395.png" height="240" alt="Arte de しろみ" title="Arte de しろみ"/></a>
-<a href="https://www.pixiv.net/en/users/24678441"><img src="https://nekos.best/api/v2/neko/d6c87369-732b-4dda-ad1f-21a66fe10a42.png" height="240" alt="Arte de 陽" title="Arte de 陽"/></a>
-<a href="https://www.pixiv.net/en/users/19524083"><img src="https://nekos.best/api/v2/neko/71ebdaa9-7db8-4c05-bdbc-6351e04e5cc8.png" height="240" alt="Arte de 星野つむぎ" title="Arte de 星野つむぎ"/></a>
+<a href="https://www.pixiv.net/en/users/5768971"><img src="https://nekos.best/api/v2/neko/07b98ff6-7d49-44d6-abb2-e423790ba493.png" height="240" alt="Arte de jimmy" title="Arte de jimmy"/></a>
+<a href="https://twitter.com/_sisoha"><img src="https://nekos.best/api/v2/neko/db91b98b-9632-4242-baca-a75d26c4ae38.png" height="240" alt="Arte de しそは" title="Arte de しそは"/></a>
+<a href="https://www.pixiv.net/en/users/81333085"><img src="https://nekos.best/api/v2/neko/95e4b0da-8fa9-4d3d-8fdd-a84514b784fa.png" height="240" alt="Arte de みはす" title="Arte de みはす"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
