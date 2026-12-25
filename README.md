@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/> **Reencarné como dev de Android y ahora tengo Compose.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/> **Hoy toca entrenar: un commit más y subo de nivel.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/42748225"><img src="https://nekos.best/api/v2/waifu/d5a62658-52b0-462a-8c34-1e8c3f209b13.png" height="240" alt="Arte de のっけ" title="Arte de のっけ"/></a>
-<a href="https://www.pixiv.net/en/users/27517"><img src="https://nekos.best/api/v2/waifu/c5835bf3-9a01-4d8d-9528-a18f00f0427b.png" height="240" alt="Arte de 藤ちょこ（藤原）" title="Arte de 藤ちょこ（藤原）"/></a>
-<a href="https://www.pixiv.net/en/users/59654750"><img src="https://nekos.best/api/v2/waifu/6b8a9ef1-a43e-47f0-9023-f11bd096484f.png" height="240" alt="Arte de 杜野わこ" title="Arte de 杜野わこ"/></a>
+<a href="https://www.pixiv.net/en/users/884930"><img src="https://nekos.best/api/v2/kitsune/85006e02-e9b2-4bdf-acfa-930753d39bae.png" height="240" alt="Arte de 一瀬しらは" title="Arte de 一瀬しらは"/></a>
+<a href="https://www.pixiv.net/en/users/19095613"><img src="https://nekos.best/api/v2/kitsune/9a7b1378-ab9e-4bed-a97b-f4085891a950.png" height="240" alt="Arte de 蒼ウサギ" title="Arte de 蒼ウサギ"/></a>
+<a href="https://www.pixiv.net/en/users/15354921"><img src="https://nekos.best/api/v2/kitsune/34c01a19-6eb6-4f39-b88e-6273c1939f3e.png" height="240" alt="Arte de おきつね" title="Arte de おきつね"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
