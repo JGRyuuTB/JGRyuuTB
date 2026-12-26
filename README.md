@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **Refactorizar es mi técnica secreta.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/> **Dattebayo: Gradle sync terminado.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/4403610"><img src="https://nekos.best/api/v2/kitsune/3d06b78b-a82f-4316-a763-304792dbbabf.png" height="240" alt="Arte de かめかめ" title="Arte de かめかめ"/></a>
-<a href="https://www.pixiv.net/en/users/12998914"><img src="https://nekos.best/api/v2/kitsune/11ebaead-3058-4332-a6b4-f2334d435560.png" height="240" alt="Arte de のばでぃ" title="Arte de のばでぃ"/></a>
-<a href="https://www.pixiv.net/en/users/18143383"><img src="https://nekos.best/api/v2/kitsune/8f03ce50-7f19-4915-a07a-768128198594.png" height="240" alt="Arte de 特别咸的小新" title="Arte de 特别咸的小新"/></a>
+<a href="https://twitter.com/Dark_PEM"><img src="https://nekos.best/api/v2/waifu/932ee78d-1d76-4710-b29d-5bf95bd96ec5.png" height="240" alt="Arte de 黒炎紳士" title="Arte de 黒炎紳士"/></a>
+<a href="https://twitter.com/Yuzurisa15"><img src="https://nekos.best/api/v2/waifu/e1c18b8e-8856-4c6e-9ef9-e7db92230a42.png" height="240" alt="Arte de Risa Yuzuki" title="Arte de Risa Yuzuki"/></a>
+<a href="https://twitter.com/BLUEON_55"><img src="https://nekos.best/api/v2/waifu/fe69ad51-bf16-4528-8e72-bdfcb15fb3f8.png" height="240" alt="Arte de BLUEON_55" title="Arte de BLUEON_55"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
