@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **Power level: over 9000 commits.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center" alt=""/> **Nakama primero, commits después.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/18095070"><img src="https://nekos.best/api/v2/kitsune/de409de8-bed1-4f8a-897a-c6813f09fb7b.png" height="240" alt="Arte de karory" title="Arte de karory"/></a>
-<a href="https://www.pixiv.net/en/users/53305649"><img src="https://nekos.best/api/v2/kitsune/6134bcd2-66bc-40db-ab4d-180391e0ce39.png" height="240" alt="Arte de みなも" title="Arte de みなも"/></a>
-<a href="https://twitter.com/kurokumaa"><img src="https://nekos.best/api/v2/kitsune/41c70acd-17a1-493b-b861-bb1930a5dddc.png" height="240" alt="Arte de 高熊 クロ" title="Arte de 高熊 クロ"/></a>
+<a href="https://www.pixiv.net/en/users/39711325"><img src="https://nekos.best/api/v2/neko/d85f416e-cb89-4df2-9565-ae1867d733aa.png" height="240" alt="Arte de ななのめ" title="Arte de ななのめ"/></a>
+<a href="https://www.pixiv.net/en/users/9155411"><img src="https://nekos.best/api/v2/neko/67d9337e-44b7-4195-b8a6-a14425ff4193.png" height="240" alt="Arte de rucaco/るかこ" title="Arte de rucaco/るかこ"/></a>
+<a href="https://twitter.com/nanahana_nanana"><img src="https://nekos.best/api/v2/neko/ae2df95e-094d-4c1a-a3bc-ba042f163f0e.png" height="240" alt="Arte de ななはな" title="Arte de ななはな"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
