@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="24" align="center" alt=""/> **Los mejores kernels se compilan con determinación.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="24" align="center" alt=""/> **Nakama primero, commits después.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/18145190"><img src="https://nekos.best/api/v2/waifu/9b8ae3e0-84e9-46fc-a68d-3ba6f5aabefb.png" height="240" alt="Arte de ぽち丸" title="Arte de ぽち丸"/></a>
-<a href="https://www.pixiv.net/en/users/115914341"><img src="https://nekos.best/api/v2/waifu/ddcc7821-aed3-4ee3-8213-9427378c848b.png" height="240" alt="Arte de Yireh" title="Arte de Yireh"/></a>
-<a href="https://twitter.com/fvikc7355"><img src="https://nekos.best/api/v2/waifu/9c64e8b3-f990-4f44-8960-8e58cb2ab780.png" height="240" alt="Arte de 代白(しろ)" title="Arte de 代白(しろ)"/></a>
+<a href="https://www.pixiv.net/en/users/28478367"><img src="https://nekos.best/api/v2/neko/fa54db9a-ab1f-40de-a42d-16f9ff9b3955.png" height="240" alt="Arte de 5ma.(ごま)" title="Arte de 5ma.(ごま)"/></a>
+<a href="https://www.pixiv.net/en/users/29694453"><img src="https://nekos.best/api/v2/neko/3bb65dc1-ed52-4b73-81fa-366e08f1c168.png" height="240" alt="Arte de ツユハ" title="Arte de ツユハ"/></a>
+<a href="https://www.pixiv.net/en/users/93257787"><img src="https://nekos.best/api/v2/neko/bb884d37-ba90-4c5f-9775-48fd7f7aac52.png" height="240" alt="Arte de ハピイヌ" title="Arte de ハピイヌ"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
