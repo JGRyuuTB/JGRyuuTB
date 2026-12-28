@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **Senpai, mira mi pull request.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center" alt=""/> **Cada línea de código es un paso hacia el siguiente arco.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://twitter.com/moka_cone/"><img src="https://nekos.best/api/v2/kitsune/c48c826e-c643-4fac-9111-cc865e081332.png" height="240" alt="Arte de 柊 モカ" title="Arte de 柊 モカ"/></a>
-<a href="https://www.pixiv.net/en/users/201323"><img src="https://nekos.best/api/v2/kitsune/82b407b6-c84f-4f90-bcec-18a0fe6f7461.png" height="240" alt="Arte de 桜あに" title="Arte de 桜あに"/></a>
-<a href="https://www.pixiv.net/en/users/13951855"><img src="https://nekos.best/api/v2/kitsune/3d0944a8-27e7-4af3-9dcf-289c5aacd70a.png" height="240" alt="Arte de ムル" title="Arte de ムル"/></a>
+<a href="https://www.pixiv.net/en/users/74121817"><img src="https://nekos.best/api/v2/neko/27a1ca1d-59d6-4117-b94a-e516e27e3d5b.png" height="240" alt="Arte de 茶葉" title="Arte de 茶葉"/></a>
+<a href="https://twitter.com/nana_kaguraaa"><img src="https://nekos.best/api/v2/neko/d912986a-73da-41b0-a79e-f82aafc7da6f.png" height="240" alt="Arte de nana_kaguraaa" title="Arte de nana_kaguraaa"/></a>
+<a href="https://twitter.com/pookke33"><img src="https://nekos.best/api/v2/neko/9fe1a6e9-b942-490a-8742-5d1ed5cf3097.png" height="240" alt="Arte de ぽっけ" title="Arte de ぽっけ"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
