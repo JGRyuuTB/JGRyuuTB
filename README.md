@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center" alt=""/> **Cada línea de código es un paso hacia el siguiente arco.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center" alt=""/> **Reencarné como dev de Android y ahora tengo Compose.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/74121817"><img src="https://nekos.best/api/v2/neko/27a1ca1d-59d6-4117-b94a-e516e27e3d5b.png" height="240" alt="Arte de 茶葉" title="Arte de 茶葉"/></a>
-<a href="https://twitter.com/nana_kaguraaa"><img src="https://nekos.best/api/v2/neko/d912986a-73da-41b0-a79e-f82aafc7da6f.png" height="240" alt="Arte de nana_kaguraaa" title="Arte de nana_kaguraaa"/></a>
-<a href="https://twitter.com/pookke33"><img src="https://nekos.best/api/v2/neko/9fe1a6e9-b942-490a-8742-5d1ed5cf3097.png" height="240" alt="Arte de ぽっけ" title="Arte de ぽっけ"/></a>
+<a href="https://www.pixiv.net/en/users/32843075"><img src="https://nekos.best/api/v2/waifu/49bb1e41-b5e1-4018-b261-97a0125e2db3.png" height="240" alt="Arte de nasii" title="Arte de nasii"/></a>
+<a href="https://www.pixiv.net/en/users/36288535"><img src="https://nekos.best/api/v2/waifu/e33158c6-a177-4e69-ac0e-9f6b0bf0dbd4.png" height="240" alt="Arte de DARAN9" title="Arte de DARAN9"/></a>
+<a href="https://www.pixiv.net/en/users/720383"><img src="https://nekos.best/api/v2/waifu/d47f1571-544a-4ef4-aac2-5fd0990ac1ae.png" height="240" alt="Arte de Leafpie zaurus" title="Arte de Leafpie zaurus"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
