@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="24" align="center" alt=""/> **Si el build falla, es solo el episodio de relleno.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center" alt=""/> **El poder de la amistad también compila a la primera.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/13471572"><img src="https://nekos.best/api/v2/neko/8c6fd94a-3521-4774-9c6f-b3e21f646fd3.png" height="240" alt="Arte de しき" title="Arte de しき"/></a>
-<a href="https://www.pixiv.net/en/users/50646281"><img src="https://nekos.best/api/v2/neko/8a07f8a4-7f07-4682-a6a0-dcc2f1f933a0.png" height="240" alt="Arte de 日向青" title="Arte de 日向青"/></a>
-<a href="https://twitter.com/tetikun"><img src="https://nekos.best/api/v2/neko/2b26d1ba-631d-4565-bc92-2c96fd85e0ab.png" height="240" alt="Arte de teti" title="Arte de teti"/></a>
+<a href="https://www.pixiv.net/en/users/2622882"><img src="https://nekos.best/api/v2/waifu/65d32620-772d-4598-8b23-17c7c378c3a9.png" height="240" alt="Arte de 茶桜さゆ" title="Arte de 茶桜さゆ"/></a>
+<a href="https://www.pixiv.net/en/users/32323646"><img src="https://nekos.best/api/v2/waifu/468bc73c-d726-4a14-9395-9f340dca5eda.png" height="240" alt="Arte de 有木えいり" title="Arte de 有木えいり"/></a>
+<a href="https://www.pixiv.net/en/users/30167962"><img src="https://nekos.best/api/v2/waifu/b836bcd4-463d-4187-9cbf-062b59fa6117.png" height="240" alt="Arte de LISU" title="Arte de LISU"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
