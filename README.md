@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center" alt=""/> **Reencarné como dev de Android y ahora tengo Compose.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="24" align="center" alt=""/> **Si el build falla, es solo el episodio de relleno.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/32843075"><img src="https://nekos.best/api/v2/waifu/49bb1e41-b5e1-4018-b261-97a0125e2db3.png" height="240" alt="Arte de nasii" title="Arte de nasii"/></a>
-<a href="https://www.pixiv.net/en/users/36288535"><img src="https://nekos.best/api/v2/waifu/e33158c6-a177-4e69-ac0e-9f6b0bf0dbd4.png" height="240" alt="Arte de DARAN9" title="Arte de DARAN9"/></a>
-<a href="https://www.pixiv.net/en/users/720383"><img src="https://nekos.best/api/v2/waifu/d47f1571-544a-4ef4-aac2-5fd0990ac1ae.png" height="240" alt="Arte de Leafpie zaurus" title="Arte de Leafpie zaurus"/></a>
+<a href="https://www.pixiv.net/en/users/13471572"><img src="https://nekos.best/api/v2/neko/8c6fd94a-3521-4774-9c6f-b3e21f646fd3.png" height="240" alt="Arte de しき" title="Arte de しき"/></a>
+<a href="https://www.pixiv.net/en/users/50646281"><img src="https://nekos.best/api/v2/neko/8a07f8a4-7f07-4682-a6a0-dcc2f1f933a0.png" height="240" alt="Arte de 日向青" title="Arte de 日向青"/></a>
+<a href="https://twitter.com/tetikun"><img src="https://nekos.best/api/v2/neko/2b26d1ba-631d-4565-bc92-2c96fd85e0ab.png" height="240" alt="Arte de teti" title="Arte de teti"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
