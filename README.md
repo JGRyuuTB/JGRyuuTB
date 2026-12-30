@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center" alt=""/> **El poder de la amistad también compila a la primera.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="24" align="center" alt=""/> **Si el build falla, es solo el episodio de relleno.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/2622882"><img src="https://nekos.best/api/v2/waifu/65d32620-772d-4598-8b23-17c7c378c3a9.png" height="240" alt="Arte de 茶桜さゆ" title="Arte de 茶桜さゆ"/></a>
-<a href="https://www.pixiv.net/en/users/32323646"><img src="https://nekos.best/api/v2/waifu/468bc73c-d726-4a14-9395-9f340dca5eda.png" height="240" alt="Arte de 有木えいり" title="Arte de 有木えいり"/></a>
-<a href="https://www.pixiv.net/en/users/30167962"><img src="https://nekos.best/api/v2/waifu/b836bcd4-463d-4187-9cbf-062b59fa6117.png" height="240" alt="Arte de LISU" title="Arte de LISU"/></a>
+<a href="https://www.pixiv.net/en/users/45258215"><img src="https://nekos.best/api/v2/kitsune/51beb4f4-b0ae-48f7-81b4-c107cdd4fb9f.png" height="240" alt="Arte de Kosh" title="Arte de Kosh"/></a>
+<a href="https://www.pixiv.net/en/users/31711889"><img src="https://nekos.best/api/v2/kitsune/6c69bc1c-413f-4e28-9419-acc410eb6e99.png" height="240" alt="Arte de bexercube" title="Arte de bexercube"/></a>
+<a href="https://www.pixiv.net/en/users/30231545"><img src="https://nekos.best/api/v2/kitsune/c911185e-880a-43c4-8a81-a00139d4a254.png" height="240" alt="Arte de さめ" title="Arte de さめ"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
