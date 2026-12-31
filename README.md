@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/> **El código limpio es el verdadero final feliz.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center" alt=""/> **Power level: over 9000 commits.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/24428751"><img src="https://nekos.best/api/v2/waifu/9ecf85c8-b6b4-4ea9-a924-92d6f12e634a.png" height="240" alt="Arte de きらら" title="Arte de きらら"/></a>
-<a href="https://www.pixiv.net/en/users/1878082"><img src="https://nekos.best/api/v2/waifu/8bbfee9a-1c6b-4c7f-98e1-750c990b6b7d.png" height="240" alt="Arte de モ誰" title="Arte de モ誰"/></a>
-<a href="https://twitter.com/fvikc7355"><img src="https://nekos.best/api/v2/waifu/f489a976-b4ed-40f9-9597-d4e40948d83a.png" height="240" alt="Arte de 代白(しろ)" title="Arte de 代白(しろ)"/></a>
+<a href="https://www.pixiv.net/en/users/7509825"><img src="https://nekos.best/api/v2/neko/0810dffa-f25c-474e-81c8-52d268c2c896.png" height="240" alt="Arte de KONGYA" title="Arte de KONGYA"/></a>
+<a href="https://www.pixiv.net/en/users/29164302"><img src="https://nekos.best/api/v2/neko/f5b96524-89f4-4c7c-b59a-6bf46168a23b.png" height="240" alt="Arte de 緑風マルト" title="Arte de 緑風マルト"/></a>
+<a href="https://twitter.com/chanmarorunoe"><img src="https://nekos.best/api/v2/neko/fde578c5-adfa-4a79-bb30-9505b9998ff4.png" height="240" alt="Arte de ちゃんまろる" title="Arte de ちゃんまろる"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
