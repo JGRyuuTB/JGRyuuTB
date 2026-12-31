@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/> **Nakama primero, commits después.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/> **El código limpio es el verdadero final feliz.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/2275965"><img src="https://nekos.best/api/v2/kitsune/271f7705-bc67-41d1-a29d-3fd9040f83a9.png" height="240" alt="Arte de フローラル納豆" title="Arte de フローラル納豆"/></a>
-<a href="https://twitter.com/Oxenia0"><img src="https://nekos.best/api/v2/kitsune/cff3ca5a-1bb8-4fea-847e-64402ccb82d0.png" height="240" alt="Arte de Oxenia" title="Arte de Oxenia"/></a>
-<a href="https://www.pixiv.net/en/users/1549746"><img src="https://nekos.best/api/v2/kitsune/32d74727-06be-4248-95e8-6cb0ada5486a.png" height="240" alt="Arte de fuepo" title="Arte de fuepo"/></a>
+<a href="https://www.pixiv.net/en/users/24428751"><img src="https://nekos.best/api/v2/waifu/9ecf85c8-b6b4-4ea9-a924-92d6f12e634a.png" height="240" alt="Arte de きらら" title="Arte de きらら"/></a>
+<a href="https://www.pixiv.net/en/users/1878082"><img src="https://nekos.best/api/v2/waifu/8bbfee9a-1c6b-4c7f-98e1-750c990b6b7d.png" height="240" alt="Arte de モ誰" title="Arte de モ誰"/></a>
+<a href="https://twitter.com/fvikc7355"><img src="https://nekos.best/api/v2/waifu/f489a976-b4ed-40f9-9597-d4e40948d83a.png" height="240" alt="Arte de 代白(しろ)" title="Arte de 代白(しろ)"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
