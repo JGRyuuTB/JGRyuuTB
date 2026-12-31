@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/> **El poder de la amistad también compila a la primera.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/> **Nakama primero, commits después.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f338/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://twitter.com/divergenceok"><img src="https://nekos.best/api/v2/neko/bd8be7f5-72ab-42c2-80da-d389b11359c5.png" height="240" alt="Arte de divergenceok" title="Arte de divergenceok"/></a>
-<a href="https://www.pixiv.net/en/users/103410"><img src="https://nekos.best/api/v2/neko/16c9483f-8141-41b9-98b2-6a286528c570.png" height="240" alt="Arte de スコッティ" title="Arte de スコッティ"/></a>
-<a href="https://twitter.com/tooo88"><img src="https://nekos.best/api/v2/neko/7cd3f884-c1cb-4462-919b-f5f565411d18.png" height="240" alt="Arte de とぅー" title="Arte de とぅー"/></a>
+<a href="https://www.pixiv.net/en/users/2275965"><img src="https://nekos.best/api/v2/kitsune/271f7705-bc67-41d1-a29d-3fd9040f83a9.png" height="240" alt="Arte de フローラル納豆" title="Arte de フローラル納豆"/></a>
+<a href="https://twitter.com/Oxenia0"><img src="https://nekos.best/api/v2/kitsune/cff3ca5a-1bb8-4fea-847e-64402ccb82d0.png" height="240" alt="Arte de Oxenia" title="Arte de Oxenia"/></a>
+<a href="https://www.pixiv.net/en/users/1549746"><img src="https://nekos.best/api/v2/kitsune/32d74727-06be-4248-95e8-6cb0ada5486a.png" height="240" alt="Arte de fuepo" title="Arte de fuepo"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
