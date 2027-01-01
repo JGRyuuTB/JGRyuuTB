@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center" alt=""/> **Power level: over 9000 commits.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f496/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/> **Senpai, mira mi pull request.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/7509825"><img src="https://nekos.best/api/v2/neko/0810dffa-f25c-474e-81c8-52d268c2c896.png" height="240" alt="Arte de KONGYA" title="Arte de KONGYA"/></a>
-<a href="https://www.pixiv.net/en/users/29164302"><img src="https://nekos.best/api/v2/neko/f5b96524-89f4-4c7c-b59a-6bf46168a23b.png" height="240" alt="Arte de 緑風マルト" title="Arte de 緑風マルト"/></a>
-<a href="https://twitter.com/chanmarorunoe"><img src="https://nekos.best/api/v2/neko/fde578c5-adfa-4a79-bb30-9505b9998ff4.png" height="240" alt="Arte de ちゃんまろる" title="Arte de ちゃんまろる"/></a>
+<a href="https://www.pixiv.net/en/users/2502202"><img src="https://nekos.best/api/v2/neko/d5a1b77e-2194-4b67-8193-c0791ff50827.png" height="240" alt="Arte de 橙狼" title="Arte de 橙狼"/></a>
+<a href="https://www.pixiv.net/en/users/19475561"><img src="https://nekos.best/api/v2/neko/998b0782-6ef4-406e-a1d4-fdfa4b435ae6.png" height="240" alt="Arte de ろーと" title="Arte de ろーと"/></a>
+<a href="https://twitter.com/Ri0177"><img src="https://nekos.best/api/v2/neko/07dac540-bf40-48ae-84f8-1904fdc868d2.png" height="240" alt="Arte de Riri" title="Arte de Riri"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
