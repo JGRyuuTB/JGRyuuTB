@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **Debuggear de madrugada: arco de entrenamiento activado.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Debuggear de madrugada: arco de entrenamiento activado.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/42748225"><img src="https://nekos.best/api/v2/waifu/d5a62658-52b0-462a-8c34-1e8c3f209b13.png" height="240" alt="Arte de のっけ" title="Arte de のっけ"/></a>
-<a href="https://www.pixiv.net/en/users/19600013"><img src="https://nekos.best/api/v2/waifu/c2fe9f73-79bd-489a-bcab-f525754f40cf.png" height="240" alt="Arte de カノ" title="Arte de カノ"/></a>
-<a href="https://twitter.com/yne_nenene"><img src="https://nekos.best/api/v2/waifu/c5c4705e-1bdd-47ea-b8f2-0297a924cee7.png" height="240" alt="Arte de ゅね" title="Arte de ゅね"/></a>
+<a href="https://twitter.com/Ame_929"><img src="https://nekos.best/api/v2/waifu/eb5ebe53-8524-4b5a-bf7a-4a0129e61c58.png" height="240" alt="Arte de Ameもち" title="Arte de Ameもち"/></a>
+<a href="https://www.pixiv.net/en/users/44775338"><img src="https://nekos.best/api/v2/waifu/b6694540-4386-4335-aeba-f5d6984bf4fc.png" height="240" alt="Arte de dalla" title="Arte de dalla"/></a>
+<a href="https://twitter.com/ntako1225"><img src="https://nekos.best/api/v2/waifu/f858db6c-38fb-467d-a6cb-d09762dc94a8.png" height="240" alt="Arte de ntako1225" title="Arte de ntako1225"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
