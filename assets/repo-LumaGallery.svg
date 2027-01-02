@@ -1,10 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="124" viewBox="0 0 400 124" role="img" aria-label="Repositorio ZeroTK">
-<title>Repositorio ZeroTK</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="124" viewBox="0 0 400 124" role="img" aria-label="Repositorio LumaGallery">
+<title>Repositorio LumaGallery</title>
 <rect x=".5" y=".5" rx="22" width="399" height="123" fill="#1a1110" stroke="#534341"/>
 <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
 <path transform="translate(24 24)" d="M8 .6l2.3 4.9 5.3.7-3.9 3.7 1 5.3L8 12.6 3.3 15.2l1-5.3L.4 6.2l5.3-.7z" fill="#dc0000"/>
-<text x="48" y="38" font-size="16" font-weight="700" fill="#ffb4a9" text-anchor="start">ZeroTK</text>
-<text x="26" y="64" font-size="12.5" font-weight="400" fill="#e7bdb7" text-anchor="start">Sin descripción.</text>
+<text x="48" y="38" font-size="16" font-weight="700" fill="#ffb4a9" text-anchor="start">LumaGallery</text>
+<text x="26" y="64" font-size="12.5" font-weight="400" fill="#e7bdb7" text-anchor="start">Galería Android en Material 3 Expressive con Jetpack</text>
+<text x="26" y="82" font-size="12.5" font-weight="400" fill="#e7bdb7" text-anchor="start">Media3, fotos animadas, iconos propios y…</text>
 <circle cx="31" cy="104" r="5" fill="#A97BFF"/>
 <text x="42" y="108" font-size="12" font-weight="400" fill="#a08c89" text-anchor="start">Kotlin</text>
 <path transform="translate(96 96) scale(.8)" d="M8 .6l2.3 4.9 5.3.7-3.9 3.7 1 5.3L8 12.6 3.3 15.2l1-5.3L.4 6.2l5.3-.7z" fill="#a08c89"/>

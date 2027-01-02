@@ -31,10 +31,10 @@
 <br/><br/>
 
 <!--REPOS_START-->
+<a href="https://github.com/JGRyuuTB/LumaGallery"><img src="assets/repo-LumaGallery.svg" width="400" alt="LumaGallery"/></a>
 <a href="https://github.com/JGRyuuTB/Pixel-Gallery"><img src="assets/repo-Pixel-Gallery.svg" width="400" alt="Pixel-Gallery"/></a>
 <a href="https://github.com/JGRyuuTB/ZERO-002-RTX-Kernel"><img src="assets/repo-ZERO-002-RTX-Kernel.svg" width="400" alt="ZERO-002-RTX-Kernel"/></a>
 <a href="https://github.com/JGRyuuTB/aurora-player"><img src="assets/repo-aurora-player.svg" width="400" alt="aurora-player"/></a>
-<a href="https://github.com/JGRyuuTB/ZeroTK"><img src="assets/repo-ZeroTK.svg" width="400" alt="ZeroTK"/></a>
 <!--REPOS_END-->
 
 <br/><br/>
@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Debuggear de madrugada: arco de entrenamiento activado.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **Los mejores kernels se compilan con determinación.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://twitter.com/Ame_929"><img src="https://nekos.best/api/v2/waifu/eb5ebe53-8524-4b5a-bf7a-4a0129e61c58.png" height="240" alt="Arte de Ameもち" title="Arte de Ameもち"/></a>
-<a href="https://www.pixiv.net/en/users/44775338"><img src="https://nekos.best/api/v2/waifu/b6694540-4386-4335-aeba-f5d6984bf4fc.png" height="240" alt="Arte de dalla" title="Arte de dalla"/></a>
-<a href="https://twitter.com/ntako1225"><img src="https://nekos.best/api/v2/waifu/f858db6c-38fb-467d-a6cb-d09762dc94a8.png" height="240" alt="Arte de ntako1225" title="Arte de ntako1225"/></a>
+<a href="https://www.pixiv.net/en/users/65248431"><img src="https://nekos.best/api/v2/waifu/4657aad5-28f0-4887-a4f9-2729bebac314.png" height="240" alt="Arte de 香日あかる" title="Arte de 香日あかる"/></a>
+<a href="https://www.pixiv.net/en/users/62390569"><img src="https://nekos.best/api/v2/waifu/80465333-1f92-4d76-9c1b-c43d14ec7473.png" height="240" alt="Arte de ペンギン4" title="Arte de ペンギン4"/></a>
+<a href="https://www.pixiv.net/en/users/37982618"><img src="https://nekos.best/api/v2/waifu/d4c3d313-a6e9-4eed-bc44-117e2e308954.png" height="240" alt="Arte de wakaraaan" title="Arte de wakaraaan"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
