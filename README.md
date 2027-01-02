@@ -134,7 +134,7 @@
 <div align="center">
 
 <!--RANDOM_START-->
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/> **Los mejores kernels se compilan con determinación.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f409/512.gif" width="24" align="center" alt=""/>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/> **Plot twist: el bug estaba en el kernel.** <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f365/512.gif" width="24" align="center" alt=""/>
 <!--RANDOM_END-->
 
 <sub>Se actualiza solo con GitHub Actions</sub>
@@ -142,9 +142,9 @@
 <br/>
 
 <!--WAIFU_START-->
-<a href="https://www.pixiv.net/en/users/65248431"><img src="https://nekos.best/api/v2/waifu/4657aad5-28f0-4887-a4f9-2729bebac314.png" height="240" alt="Arte de 香日あかる" title="Arte de 香日あかる"/></a>
-<a href="https://www.pixiv.net/en/users/62390569"><img src="https://nekos.best/api/v2/waifu/80465333-1f92-4d76-9c1b-c43d14ec7473.png" height="240" alt="Arte de ペンギン4" title="Arte de ペンギン4"/></a>
-<a href="https://www.pixiv.net/en/users/37982618"><img src="https://nekos.best/api/v2/waifu/d4c3d313-a6e9-4eed-bc44-117e2e308954.png" height="240" alt="Arte de wakaraaan" title="Arte de wakaraaan"/></a>
+<a href="https://www.pixiv.net/en/users/660275/artworks"><img src="https://nekos.best/api/v2/kitsune/78795a3e-7127-47a2-8faa-95da140eee20.png" height="240" alt="Arte de noboru" title="Arte de noboru"/></a>
+<a href="https://www.pixiv.net/en/users/12216015"><img src="https://nekos.best/api/v2/kitsune/f9c97575-71f0-41f8-8900-0f8218445177.png" height="240" alt="Arte de リョウ" title="Arte de リョウ"/></a>
+<a href="https://www.pixiv.net/en/users/29280440"><img src="https://nekos.best/api/v2/kitsune/bf1a3494-65b1-4ca0-a55c-5c23d0ee500d.png" height="240" alt="Arte de 狐宮しろね" title="Arte de 狐宮しろね"/></a>
 <br/><sub>Imágenes vía <a href="https://nekos.best">nekos.best</a></sub>
 <!--WAIFU_END-->
 
